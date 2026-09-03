@@ -1,0 +1,7 @@
+surveillance_id,timestamp,subject_a,subject_b_or_asset,location_id,observation_type,description
+SRV-1001,2026-08-19T11:05:00,P002,L003,L003,VISIT,Subject observed at location
+SRV-1002,2026-08-20T18:02:00,P001,P003,L001,CO_LOCATION,Two persons observed in same location window
+SRV-1003,2026-08-20T19:04:00,P003,P007,L004,CO_LOCATION,Two persons observed in same location window
+SRV-1004,2026-08-21T18:21:00,P001,P005,L006,CO_LOCATION,Two persons observed in same location window
+SRV-1005,2026-08-24T15:30:00,P003,P011,L006,CO_LOCATION,Two persons observed in same location window
+SRV-1006,2026-08-27T15:21:00,P015,P007,L002,CO_LOCATION,Two persons observed in same location window

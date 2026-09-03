@@ -1,0 +1,54 @@
+[
+  {
+    "community_id": "C01",
+    "name": "Northstar",
+    "members": [
+      "P001",
+      "P002",
+      "P005",
+      "P017",
+      "P023"
+    ],
+    "description": "Primary Pune contact cluster with strong communication density."
+  },
+  {
+    "community_id": "C02",
+    "name": "Meridian",
+    "members": [
+      "P003",
+      "P004",
+      "P007",
+      "P011",
+      "P015",
+      "P020"
+    ],
+    "description": "Core logistics and intermediary cluster."
+  },
+  {
+    "community_id": "C03",
+    "name": "East Corridor",
+    "members": [
+      "P006",
+      "P008",
+      "P010",
+      "P013",
+      "P018",
+      "P021",
+      "P024"
+    ],
+    "description": "Industrial-area support cluster."
+  },
+  {
+    "community_id": "C04",
+    "name": "Harbor",
+    "members": [
+      "P009",
+      "P012",
+      "P014",
+      "P016",
+      "P019",
+      "P022"
+    ],
+    "description": "Mumbai-linked external cluster."
+  }
+]

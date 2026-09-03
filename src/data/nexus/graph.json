@@ -1,0 +1,2076 @@
+{
+  "case_id": "24-0817",
+  "case_title": "Operation Meridian",
+  "synthetic": true,
+  "nodes": [
+    {
+      "id": "P001",
+      "label": "Rahul Sharma",
+      "type": "PERSON",
+      "community": "C01"
+    },
+    {
+      "id": "P002",
+      "label": "Priya Mehta",
+      "type": "PERSON",
+      "community": "C01"
+    },
+    {
+      "id": "P003",
+      "label": "Imran Khan",
+      "type": "PERSON",
+      "community": "C02"
+    },
+    {
+      "id": "P004",
+      "label": "Neeraj Kulkarni",
+      "type": "PERSON",
+      "community": "C02"
+    },
+    {
+      "id": "P005",
+      "label": "Aisha Verma",
+      "type": "PERSON",
+      "community": "C01"
+    },
+    {
+      "id": "P006",
+      "label": "Vikram Joshi",
+      "type": "PERSON",
+      "community": "C03"
+    },
+    {
+      "id": "P007",
+      "label": "Sanjay Patil",
+      "type": "PERSON",
+      "community": "C02"
+    },
+    {
+      "id": "P008",
+      "label": "Karan Deshmukh",
+      "type": "PERSON",
+      "community": "C03"
+    },
+    {
+      "id": "P009",
+      "label": "Meena Rao",
+      "type": "PERSON",
+      "community": "C04"
+    },
+    {
+      "id": "P010",
+      "label": "Aditya Nair",
+      "type": "PERSON",
+      "community": "C03"
+    },
+    {
+      "id": "P011",
+      "label": "Farhan Ali",
+      "type": "PERSON",
+      "community": "C02"
+    },
+    {
+      "id": "P012",
+      "label": "Nisha Bapat",
+      "type": "PERSON",
+      "community": "C04"
+    },
+    {
+      "id": "P013",
+      "label": "Rakesh More",
+      "type": "PERSON",
+      "community": "C03"
+    },
+    {
+      "id": "P014",
+      "label": "Tanvi Shah",
+      "type": "PERSON",
+      "community": "C04"
+    },
+    {
+      "id": "P015",
+      "label": "Sameer Khan",
+      "type": "PERSON",
+      "community": "C02"
+    },
+    {
+      "id": "P016",
+      "label": "Dev Malhotra",
+      "type": "PERSON",
+      "community": "C04"
+    },
+    {
+      "id": "P017",
+      "label": "Ritu Singh",
+      "type": "PERSON",
+      "community": "C01"
+    },
+    {
+      "id": "P018",
+      "label": "Arjun Bhosale",
+      "type": "PERSON",
+      "community": "C03"
+    },
+    {
+      "id": "P019",
+      "label": "Sana Qureshi",
+      "type": "PERSON",
+      "community": "C04"
+    },
+    {
+      "id": "P020",
+      "label": "Manoj Jadhav",
+      "type": "PERSON",
+      "community": "C02"
+    },
+    {
+      "id": "P021",
+      "label": "Kabir Rao",
+      "type": "PERSON",
+      "community": "C03"
+    },
+    {
+      "id": "P022",
+      "label": "Anita Iyer",
+      "type": "PERSON",
+      "community": "C04"
+    },
+    {
+      "id": "P023",
+      "label": "Rohan Sethi",
+      "type": "PERSON",
+      "community": "C01"
+    },
+    {
+      "id": "P024",
+      "label": "Leena Kapoor",
+      "type": "PERSON",
+      "community": "C03"
+    },
+    {
+      "id": "L001",
+      "label": "Shivaji Nagar",
+      "type": "LOCATION"
+    },
+    {
+      "id": "L002",
+      "label": "Hadapsar",
+      "type": "LOCATION"
+    },
+    {
+      "id": "L003",
+      "label": "Kharadi",
+      "type": "LOCATION"
+    },
+    {
+      "id": "L004",
+      "label": "Swargate",
+      "type": "LOCATION"
+    },
+    {
+      "id": "L005",
+      "label": "Pimpri Industrial Estate",
+      "type": "LOCATION"
+    },
+    {
+      "id": "L006",
+      "label": "Viman Nagar",
+      "type": "LOCATION"
+    },
+    {
+      "id": "L007",
+      "label": "Andheri East",
+      "type": "LOCATION"
+    },
+    {
+      "id": "L008",
+      "label": "Kurla",
+      "type": "LOCATION"
+    },
+    {
+      "id": "L009",
+      "label": "Lohegaon",
+      "type": "LOCATION"
+    },
+    {
+      "id": "L010",
+      "label": "Wakad",
+      "type": "LOCATION"
+    },
+    {
+      "id": "L011",
+      "label": "Baner",
+      "type": "LOCATION"
+    },
+    {
+      "id": "V001",
+      "label": "MH12AB1234",
+      "type": "VEHICLE"
+    },
+    {
+      "id": "V002",
+      "label": "MH12CD5678",
+      "type": "VEHICLE"
+    },
+    {
+      "id": "V003",
+      "label": "MH14EF9021",
+      "type": "VEHICLE"
+    },
+    {
+      "id": "V004",
+      "label": "MH01GH7711",
+      "type": "VEHICLE"
+    },
+    {
+      "id": "V005",
+      "label": "MH12JK4410",
+      "type": "VEHICLE"
+    },
+    {
+      "id": "V006",
+      "label": "MH04LM8822",
+      "type": "VEHICLE"
+    },
+    {
+      "id": "V007",
+      "label": "MH12NP3319",
+      "type": "VEHICLE"
+    },
+    {
+      "id": "V008",
+      "label": "MH14QR6155",
+      "type": "VEHICLE"
+    },
+    {
+      "id": "PH001",
+      "label": "+91-98XXXXXX21",
+      "type": "PHONE"
+    },
+    {
+      "id": "PH002",
+      "label": "+91-97XXXXXX48",
+      "type": "PHONE"
+    },
+    {
+      "id": "PH003",
+      "label": "+91-99XXXXXX16",
+      "type": "PHONE"
+    },
+    {
+      "id": "PH004",
+      "label": "+91-96XXXXXX73",
+      "type": "PHONE"
+    },
+    {
+      "id": "PH005",
+      "label": "+91-95XXXXXX62",
+      "type": "PHONE"
+    },
+    {
+      "id": "PH006",
+      "label": "+91-98XXXXXX09",
+      "type": "PHONE"
+    },
+    {
+      "id": "PH007",
+      "label": "+91-97XXXXXX84",
+      "type": "PHONE"
+    },
+    {
+      "id": "PH008",
+      "label": "+91-99XXXXXX53",
+      "type": "PHONE"
+    },
+    {
+      "id": "PH009",
+      "label": "+91-96XXXXXX31",
+      "type": "PHONE"
+    },
+    {
+      "id": "PH010",
+      "label": "+91-95XXXXXX28",
+      "type": "PHONE"
+    },
+    {
+      "id": "PH011",
+      "label": "+91-98XXXXXX74",
+      "type": "PHONE"
+    },
+    {
+      "id": "PH012",
+      "label": "+91-97XXXXXX15",
+      "type": "PHONE"
+    },
+    {
+      "id": "PH013",
+      "label": "+91-99XXXXXX43",
+      "type": "PHONE"
+    },
+    {
+      "id": "A001",
+      "label": "AC-AX19-0042",
+      "type": "ACCOUNT"
+    },
+    {
+      "id": "A002",
+      "label": "AC-BQ71-1184",
+      "type": "ACCOUNT"
+    },
+    {
+      "id": "A003",
+      "label": "AC-CT52-3379",
+      "type": "ACCOUNT"
+    },
+    {
+      "id": "A004",
+      "label": "AC-DL66-2098",
+      "type": "ACCOUNT"
+    },
+    {
+      "id": "A005",
+      "label": "AC-EF84-5510",
+      "type": "ACCOUNT"
+    },
+    {
+      "id": "A006",
+      "label": "AC-FP13-6722",
+      "type": "ACCOUNT"
+    },
+    {
+      "id": "A007",
+      "label": "AC-GR29-4016",
+      "type": "ACCOUNT"
+    },
+    {
+      "id": "A008",
+      "label": "AC-HV90-7851",
+      "type": "ACCOUNT"
+    },
+    {
+      "id": "A009",
+      "label": "AC-JK12-9930",
+      "type": "ACCOUNT"
+    },
+    {
+      "id": "A010",
+      "label": "AC-KM44-2197",
+      "type": "ACCOUNT"
+    },
+    {
+      "id": "O001",
+      "label": "Aster Logistics",
+      "type": "ORGANIZATION"
+    },
+    {
+      "id": "O002",
+      "label": "Blue Arc Traders",
+      "type": "ORGANIZATION"
+    },
+    {
+      "id": "O003",
+      "label": "Crescent Warehousing",
+      "type": "ORGANIZATION"
+    },
+    {
+      "id": "O004",
+      "label": "Northline Services",
+      "type": "ORGANIZATION"
+    },
+    {
+      "id": "O005",
+      "label": "Meridian Freight",
+      "type": "ORGANIZATION"
+    }
+  ],
+  "edges": [
+    {
+      "id": "R001",
+      "source": "P001",
+      "target": "PH001",
+      "type": "USES_PHONE",
+      "frequency": 1,
+      "confidence": 0.96,
+      "sourceSystem": "IDENTITY",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R002",
+      "source": "P002",
+      "target": "PH002",
+      "type": "USES_PHONE",
+      "frequency": 1,
+      "confidence": 0.96,
+      "sourceSystem": "IDENTITY",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R003",
+      "source": "P003",
+      "target": "PH003",
+      "type": "USES_PHONE",
+      "frequency": 1,
+      "confidence": 0.96,
+      "sourceSystem": "IDENTITY",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R004",
+      "source": "P004",
+      "target": "PH004",
+      "type": "USES_PHONE",
+      "frequency": 1,
+      "confidence": 0.96,
+      "sourceSystem": "IDENTITY",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R005",
+      "source": "P005",
+      "target": "PH005",
+      "type": "USES_PHONE",
+      "frequency": 1,
+      "confidence": 0.96,
+      "sourceSystem": "IDENTITY",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R006",
+      "source": "P006",
+      "target": "PH006",
+      "type": "USES_PHONE",
+      "frequency": 1,
+      "confidence": 0.96,
+      "sourceSystem": "IDENTITY",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R007",
+      "source": "P007",
+      "target": "PH007",
+      "type": "USES_PHONE",
+      "frequency": 1,
+      "confidence": 0.96,
+      "sourceSystem": "IDENTITY",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R008",
+      "source": "P008",
+      "target": "PH008",
+      "type": "USES_PHONE",
+      "frequency": 1,
+      "confidence": 0.96,
+      "sourceSystem": "IDENTITY",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R009",
+      "source": "P009",
+      "target": "PH009",
+      "type": "USES_PHONE",
+      "frequency": 1,
+      "confidence": 0.96,
+      "sourceSystem": "IDENTITY",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R010",
+      "source": "P010",
+      "target": "PH010",
+      "type": "USES_PHONE",
+      "frequency": 1,
+      "confidence": 0.96,
+      "sourceSystem": "IDENTITY",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R011",
+      "source": "P011",
+      "target": "PH003",
+      "type": "USES_PHONE",
+      "frequency": 1,
+      "confidence": 0.96,
+      "sourceSystem": "IDENTITY",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R012",
+      "source": "P012",
+      "target": "PH012",
+      "type": "USES_PHONE",
+      "frequency": 1,
+      "confidence": 0.96,
+      "sourceSystem": "IDENTITY",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R013",
+      "source": "P013",
+      "target": "PH013",
+      "type": "USES_PHONE",
+      "frequency": 1,
+      "confidence": 0.96,
+      "sourceSystem": "IDENTITY",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R014",
+      "source": "P014",
+      "target": "PH004",
+      "type": "USES_PHONE",
+      "frequency": 1,
+      "confidence": 0.96,
+      "sourceSystem": "IDENTITY",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R015",
+      "source": "P015",
+      "target": "PH001",
+      "type": "USES_PHONE",
+      "frequency": 1,
+      "confidence": 0.96,
+      "sourceSystem": "IDENTITY",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R016",
+      "source": "P016",
+      "target": "PH003",
+      "type": "USES_PHONE",
+      "frequency": 1,
+      "confidence": 0.96,
+      "sourceSystem": "IDENTITY",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R017",
+      "source": "P017",
+      "target": "PH005",
+      "type": "USES_PHONE",
+      "frequency": 1,
+      "confidence": 0.96,
+      "sourceSystem": "IDENTITY",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R018",
+      "source": "P018",
+      "target": "PH005",
+      "type": "USES_PHONE",
+      "frequency": 1,
+      "confidence": 0.96,
+      "sourceSystem": "IDENTITY",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R019",
+      "source": "P019",
+      "target": "PH006",
+      "type": "USES_PHONE",
+      "frequency": 1,
+      "confidence": 0.96,
+      "sourceSystem": "IDENTITY",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R020",
+      "source": "P020",
+      "target": "PH007",
+      "type": "USES_PHONE",
+      "frequency": 1,
+      "confidence": 0.96,
+      "sourceSystem": "IDENTITY",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R021",
+      "source": "P021",
+      "target": "PH013",
+      "type": "USES_PHONE",
+      "frequency": 1,
+      "confidence": 0.96,
+      "sourceSystem": "IDENTITY",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R022",
+      "source": "P022",
+      "target": "PH009",
+      "type": "USES_PHONE",
+      "frequency": 1,
+      "confidence": 0.96,
+      "sourceSystem": "IDENTITY",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R023",
+      "source": "P023",
+      "target": "PH010",
+      "type": "USES_PHONE",
+      "frequency": 1,
+      "confidence": 0.96,
+      "sourceSystem": "IDENTITY",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R024",
+      "source": "P024",
+      "target": "PH011",
+      "type": "USES_PHONE",
+      "frequency": 1,
+      "confidence": 0.96,
+      "sourceSystem": "IDENTITY",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R025",
+      "source": "P001",
+      "target": "V001",
+      "type": "USES_VEHICLE",
+      "frequency": 4,
+      "confidence": 0.91,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R026",
+      "source": "P003",
+      "target": "V002",
+      "type": "USES_VEHICLE",
+      "frequency": 7,
+      "confidence": 0.91,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R027",
+      "source": "P004",
+      "target": "V004",
+      "type": "USES_VEHICLE",
+      "frequency": 7,
+      "confidence": 0.91,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R028",
+      "source": "P007",
+      "target": "V003",
+      "type": "USES_VEHICLE",
+      "frequency": 5,
+      "confidence": 0.91,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R029",
+      "source": "P011",
+      "target": "V006",
+      "type": "USES_VEHICLE",
+      "frequency": 6,
+      "confidence": 0.91,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R030",
+      "source": "P015",
+      "target": "V005",
+      "type": "USES_VEHICLE",
+      "frequency": 6,
+      "confidence": 0.91,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R031",
+      "source": "P020",
+      "target": "V007",
+      "type": "USES_VEHICLE",
+      "frequency": 6,
+      "confidence": 0.91,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R032",
+      "source": "P023",
+      "target": "V008",
+      "type": "USES_VEHICLE",
+      "frequency": 9,
+      "confidence": 0.91,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R033",
+      "source": "P001",
+      "target": "A001",
+      "type": "CONTROLS_ACCOUNT",
+      "frequency": 1,
+      "confidence": 0.94,
+      "sourceSystem": "BANK",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R034",
+      "source": "P002",
+      "target": "A002",
+      "type": "CONTROLS_ACCOUNT",
+      "frequency": 1,
+      "confidence": 0.94,
+      "sourceSystem": "BANK",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R035",
+      "source": "P003",
+      "target": "A003",
+      "type": "CONTROLS_ACCOUNT",
+      "frequency": 1,
+      "confidence": 0.94,
+      "sourceSystem": "BANK",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R036",
+      "source": "P004",
+      "target": "A004",
+      "type": "CONTROLS_ACCOUNT",
+      "frequency": 1,
+      "confidence": 0.94,
+      "sourceSystem": "BANK",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R037",
+      "source": "P005",
+      "target": "A005",
+      "type": "CONTROLS_ACCOUNT",
+      "frequency": 1,
+      "confidence": 0.94,
+      "sourceSystem": "BANK",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R038",
+      "source": "P007",
+      "target": "A006",
+      "type": "CONTROLS_ACCOUNT",
+      "frequency": 1,
+      "confidence": 0.94,
+      "sourceSystem": "BANK",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R039",
+      "source": "P011",
+      "target": "A007",
+      "type": "CONTROLS_ACCOUNT",
+      "frequency": 1,
+      "confidence": 0.94,
+      "sourceSystem": "BANK",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R040",
+      "source": "P015",
+      "target": "A008",
+      "type": "CONTROLS_ACCOUNT",
+      "frequency": 1,
+      "confidence": 0.94,
+      "sourceSystem": "BANK",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R041",
+      "source": "P020",
+      "target": "A009",
+      "type": "CONTROLS_ACCOUNT",
+      "frequency": 1,
+      "confidence": 0.94,
+      "sourceSystem": "BANK",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R042",
+      "source": "P023",
+      "target": "A010",
+      "type": "CONTROLS_ACCOUNT",
+      "frequency": 1,
+      "confidence": 0.94,
+      "sourceSystem": "BANK",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R043",
+      "source": "P001",
+      "target": "O004",
+      "type": "ASSOCIATED_WITH",
+      "frequency": 1,
+      "confidence": 0.86,
+      "sourceSystem": "REPORT",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R044",
+      "source": "P003",
+      "target": "O002",
+      "type": "ASSOCIATED_WITH",
+      "frequency": 1,
+      "confidence": 0.86,
+      "sourceSystem": "REPORT",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R045",
+      "source": "P004",
+      "target": "O001",
+      "type": "ASSOCIATED_WITH",
+      "frequency": 1,
+      "confidence": 0.86,
+      "sourceSystem": "REPORT",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R046",
+      "source": "P007",
+      "target": "O003",
+      "type": "ASSOCIATED_WITH",
+      "frequency": 1,
+      "confidence": 0.86,
+      "sourceSystem": "REPORT",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": [
+        "INT-44102"
+      ]
+    },
+    {
+      "id": "R047",
+      "source": "P011",
+      "target": "O002",
+      "type": "ASSOCIATED_WITH",
+      "frequency": 1,
+      "confidence": 0.86,
+      "sourceSystem": "REPORT",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R048",
+      "source": "P015",
+      "target": "O001",
+      "type": "ASSOCIATED_WITH",
+      "frequency": 1,
+      "confidence": 0.86,
+      "sourceSystem": "REPORT",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R049",
+      "source": "P020",
+      "target": "O005",
+      "type": "ASSOCIATED_WITH",
+      "frequency": 2,
+      "confidence": 0.86,
+      "sourceSystem": "REPORT",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R050",
+      "source": "P023",
+      "target": "O004",
+      "type": "ASSOCIATED_WITH",
+      "frequency": 3,
+      "confidence": 0.86,
+      "sourceSystem": "REPORT",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R051",
+      "source": "P001",
+      "target": "P002",
+      "type": "CALLED",
+      "frequency": 18,
+      "confidence": 0.93,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R052",
+      "source": "P001",
+      "target": "P003",
+      "type": "CALLED",
+      "frequency": 14,
+      "confidence": 0.926,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": [
+        "FIR-19027",
+        "INT-44103"
+      ]
+    },
+    {
+      "id": "R053",
+      "source": "P001",
+      "target": "P004",
+      "type": "CALLED",
+      "frequency": 9,
+      "confidence": 0.906,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R054",
+      "source": "P001",
+      "target": "P005",
+      "type": "CALLED",
+      "frequency": 8,
+      "confidence": 0.902,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": [
+        "SRV-7721"
+      ]
+    },
+    {
+      "id": "R055",
+      "source": "P001",
+      "target": "P007",
+      "type": "CALLED",
+      "frequency": 7,
+      "confidence": 0.898,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R056",
+      "source": "P001",
+      "target": "P011",
+      "type": "CALLED",
+      "frequency": 9,
+      "confidence": 0.906,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R057",
+      "source": "P002",
+      "target": "P005",
+      "type": "CALLED",
+      "frequency": 6,
+      "confidence": 0.894,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R058",
+      "source": "P002",
+      "target": "P017",
+      "type": "CALLED",
+      "frequency": 5,
+      "confidence": 0.89,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R059",
+      "source": "P003",
+      "target": "P004",
+      "type": "CALLED",
+      "frequency": 12,
+      "confidence": 0.918,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R060",
+      "source": "P003",
+      "target": "P007",
+      "type": "CALLED",
+      "frequency": 10,
+      "confidence": 0.91,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R061",
+      "source": "P003",
+      "target": "P011",
+      "type": "CALLED",
+      "frequency": 9,
+      "confidence": 0.906,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": [
+        "SRV-7722"
+      ]
+    },
+    {
+      "id": "R062",
+      "source": "P003",
+      "target": "P015",
+      "type": "CALLED",
+      "frequency": 7,
+      "confidence": 0.898,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R063",
+      "source": "P004",
+      "target": "P007",
+      "type": "CALLED",
+      "frequency": 11,
+      "confidence": 0.914,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R064",
+      "source": "P004",
+      "target": "P008",
+      "type": "CALLED",
+      "frequency": 6,
+      "confidence": 0.894,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R065",
+      "source": "P004",
+      "target": "P020",
+      "type": "CALLED",
+      "frequency": 5,
+      "confidence": 0.89,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R066",
+      "source": "P005",
+      "target": "P003",
+      "type": "CALLED",
+      "frequency": 7,
+      "confidence": 0.898,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R067",
+      "source": "P005",
+      "target": "P011",
+      "type": "CALLED",
+      "frequency": 6,
+      "confidence": 0.894,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R068",
+      "source": "P006",
+      "target": "P007",
+      "type": "CALLED",
+      "frequency": 8,
+      "confidence": 0.902,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R069",
+      "source": "P006",
+      "target": "P010",
+      "type": "CALLED",
+      "frequency": 6,
+      "confidence": 0.894,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R070",
+      "source": "P007",
+      "target": "P015",
+      "type": "CALLED",
+      "frequency": 7,
+      "confidence": 0.898,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R071",
+      "source": "P007",
+      "target": "P013",
+      "type": "CALLED",
+      "frequency": 5,
+      "confidence": 0.89,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R072",
+      "source": "P008",
+      "target": "P018",
+      "type": "CALLED",
+      "frequency": 5,
+      "confidence": 0.89,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R073",
+      "source": "P010",
+      "target": "P013",
+      "type": "CALLED",
+      "frequency": 5,
+      "confidence": 0.89,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R074",
+      "source": "P011",
+      "target": "P015",
+      "type": "CALLED",
+      "frequency": 6,
+      "confidence": 0.894,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R075",
+      "source": "P015",
+      "target": "P020",
+      "type": "CALLED",
+      "frequency": 7,
+      "confidence": 0.898,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R076",
+      "source": "P020",
+      "target": "P003",
+      "type": "CALLED",
+      "frequency": 5,
+      "confidence": 0.89,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R077",
+      "source": "P021",
+      "target": "P006",
+      "type": "CALLED",
+      "frequency": 3,
+      "confidence": 0.882,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R078",
+      "source": "P023",
+      "target": "P024",
+      "type": "CALLED",
+      "frequency": 3,
+      "confidence": 0.882,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R079",
+      "source": "P009",
+      "target": "P016",
+      "type": "CALLED",
+      "frequency": 4,
+      "confidence": 0.886,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R080",
+      "source": "P012",
+      "target": "P014",
+      "type": "CALLED",
+      "frequency": 4,
+      "confidence": 0.886,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R081",
+      "source": "P014",
+      "target": "P016",
+      "type": "CALLED",
+      "frequency": 4,
+      "confidence": 0.886,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R082",
+      "source": "P018",
+      "target": "P021",
+      "type": "CALLED",
+      "frequency": 3,
+      "confidence": 0.882,
+      "sourceSystem": "CDR",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R083",
+      "source": "P001",
+      "target": "L001",
+      "type": "VISITED",
+      "frequency": 9,
+      "confidence": 0.86,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R084",
+      "source": "P002",
+      "target": "L003",
+      "type": "VISITED",
+      "frequency": 6,
+      "confidence": 0.86,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R085",
+      "source": "P003",
+      "target": "L006",
+      "type": "VISITED",
+      "frequency": 9,
+      "confidence": 0.86,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R086",
+      "source": "P004",
+      "target": "L007",
+      "type": "VISITED",
+      "frequency": 8,
+      "confidence": 0.86,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R087",
+      "source": "P005",
+      "target": "L006",
+      "type": "VISITED",
+      "frequency": 6,
+      "confidence": 0.86,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R088",
+      "source": "P006",
+      "target": "L005",
+      "type": "VISITED",
+      "frequency": 5,
+      "confidence": 0.86,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R089",
+      "source": "P007",
+      "target": "L005",
+      "type": "VISITED",
+      "frequency": 10,
+      "confidence": 0.86,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R090",
+      "source": "P008",
+      "target": "L010",
+      "type": "VISITED",
+      "frequency": 4,
+      "confidence": 0.86,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R091",
+      "source": "P009",
+      "target": "L007",
+      "type": "VISITED",
+      "frequency": 4,
+      "confidence": 0.86,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R092",
+      "source": "P010",
+      "target": "L005",
+      "type": "VISITED",
+      "frequency": 4,
+      "confidence": 0.86,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R093",
+      "source": "P011",
+      "target": "L003",
+      "type": "VISITED",
+      "frequency": 7,
+      "confidence": 0.86,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R094",
+      "source": "P012",
+      "target": "L007",
+      "type": "VISITED",
+      "frequency": 3,
+      "confidence": 0.86,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R095",
+      "source": "P013",
+      "target": "L005",
+      "type": "VISITED",
+      "frequency": 4,
+      "confidence": 0.86,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R096",
+      "source": "P014",
+      "target": "L007",
+      "type": "VISITED",
+      "frequency": 3,
+      "confidence": 0.86,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R097",
+      "source": "P015",
+      "target": "L002",
+      "type": "VISITED",
+      "frequency": 6,
+      "confidence": 0.86,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R098",
+      "source": "P016",
+      "target": "L008",
+      "type": "VISITED",
+      "frequency": 3,
+      "confidence": 0.86,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R099",
+      "source": "P017",
+      "target": "L003",
+      "type": "VISITED",
+      "frequency": 5,
+      "confidence": 0.86,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R100",
+      "source": "P018",
+      "target": "L010",
+      "type": "VISITED",
+      "frequency": 4,
+      "confidence": 0.86,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R101",
+      "source": "P019",
+      "target": "L011",
+      "type": "VISITED",
+      "frequency": 3,
+      "confidence": 0.86,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R102",
+      "source": "P020",
+      "target": "L002",
+      "type": "VISITED",
+      "frequency": 6,
+      "confidence": 0.86,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R103",
+      "source": "P021",
+      "target": "L010",
+      "type": "VISITED",
+      "frequency": 3,
+      "confidence": 0.86,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R104",
+      "source": "P022",
+      "target": "L011",
+      "type": "VISITED",
+      "frequency": 3,
+      "confidence": 0.86,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R105",
+      "source": "P023",
+      "target": "L001",
+      "type": "VISITED",
+      "frequency": 4,
+      "confidence": 0.86,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R106",
+      "source": "P024",
+      "target": "L011",
+      "type": "VISITED",
+      "frequency": 3,
+      "confidence": 0.86,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R107",
+      "source": "P001",
+      "target": "P003",
+      "type": "CO_LOCATED_WITH",
+      "frequency": 4,
+      "confidence": 0.84,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": [
+        "FIR-19027",
+        "INT-44103"
+      ]
+    },
+    {
+      "id": "R108",
+      "source": "P001",
+      "target": "P011",
+      "type": "CO_LOCATED_WITH",
+      "frequency": 3,
+      "confidence": 0.84,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R109",
+      "source": "P003",
+      "target": "P007",
+      "type": "CO_LOCATED_WITH",
+      "frequency": 5,
+      "confidence": 0.84,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R110",
+      "source": "P004",
+      "target": "P014",
+      "type": "CO_LOCATED_WITH",
+      "frequency": 2,
+      "confidence": 0.84,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R111",
+      "source": "P005",
+      "target": "P011",
+      "type": "CO_LOCATED_WITH",
+      "frequency": 3,
+      "confidence": 0.84,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R112",
+      "source": "P015",
+      "target": "P020",
+      "type": "CO_LOCATED_WITH",
+      "frequency": 4,
+      "confidence": 0.84,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R113",
+      "source": "P006",
+      "target": "P007",
+      "type": "CO_LOCATED_WITH",
+      "frequency": 3,
+      "confidence": 0.84,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R114",
+      "source": "P009",
+      "target": "P016",
+      "type": "CO_LOCATED_WITH",
+      "frequency": 2,
+      "confidence": 0.84,
+      "sourceSystem": "SURVEILLANCE",
+      "firstObserved": "2026-08-18T00:00:00",
+      "lastObserved": "2026-08-28T23:59:00",
+      "evidenceIds": []
+    },
+    {
+      "id": "R115",
+      "source": "A001",
+      "target": "A002",
+      "type": "TRANSFERRED_TO",
+      "frequency": 1,
+      "confidence": 0.93,
+      "sourceSystem": "TRANSACTION",
+      "firstObserved": "2026-08-21T04:12:00",
+      "lastObserved": "2026-08-21T04:12:00",
+      "evidenceIds": [
+        "TXE0101"
+      ]
+    },
+    {
+      "id": "R116",
+      "source": "A001",
+      "target": "A002",
+      "type": "TRANSFERRED_TO",
+      "frequency": 1,
+      "confidence": 0.93,
+      "sourceSystem": "TRANSACTION",
+      "firstObserved": "2026-08-22T05:13:00",
+      "lastObserved": "2026-08-22T05:13:00",
+      "evidenceIds": [
+        "TXE0102"
+      ]
+    },
+    {
+      "id": "R117",
+      "source": "A001",
+      "target": "A002",
+      "type": "TRANSFERRED_TO",
+      "frequency": 1,
+      "confidence": 0.93,
+      "sourceSystem": "TRANSACTION",
+      "firstObserved": "2026-08-23T06:14:00",
+      "lastObserved": "2026-08-23T06:14:00",
+      "evidenceIds": [
+        "TXE0103"
+      ]
+    },
+    {
+      "id": "R118",
+      "source": "A001",
+      "target": "A002",
+      "type": "TRANSFERRED_TO",
+      "frequency": 1,
+      "confidence": 0.93,
+      "sourceSystem": "TRANSACTION",
+      "firstObserved": "2026-08-24T07:15:00",
+      "lastObserved": "2026-08-24T07:15:00",
+      "evidenceIds": [
+        "TXE0104"
+      ]
+    },
+    {
+      "id": "R119",
+      "source": "A002",
+      "target": "A004",
+      "type": "TRANSFERRED_TO",
+      "frequency": 1,
+      "confidence": 0.93,
+      "sourceSystem": "TRANSACTION",
+      "firstObserved": "2026-08-22T07:23:00",
+      "lastObserved": "2026-08-22T07:23:00",
+      "evidenceIds": [
+        "TXE0201"
+      ]
+    },
+    {
+      "id": "R120",
+      "source": "A002",
+      "target": "A004",
+      "type": "TRANSFERRED_TO",
+      "frequency": 1,
+      "confidence": 0.93,
+      "sourceSystem": "TRANSACTION",
+      "firstObserved": "2026-08-23T08:24:00",
+      "lastObserved": "2026-08-23T08:24:00",
+      "evidenceIds": [
+        "TXE0202"
+      ]
+    },
+    {
+      "id": "R121",
+      "source": "A004",
+      "target": "A005",
+      "type": "TRANSFERRED_TO",
+      "frequency": 1,
+      "confidence": 0.93,
+      "sourceSystem": "TRANSACTION",
+      "firstObserved": "2026-08-23T10:34:00",
+      "lastObserved": "2026-08-23T10:34:00",
+      "evidenceIds": [
+        "TXE0301"
+      ]
+    },
+    {
+      "id": "R122",
+      "source": "A004",
+      "target": "A005",
+      "type": "TRANSFERRED_TO",
+      "frequency": 1,
+      "confidence": 0.93,
+      "sourceSystem": "TRANSACTION",
+      "firstObserved": "2026-08-24T11:35:00",
+      "lastObserved": "2026-08-24T11:35:00",
+      "evidenceIds": [
+        "TXE0302"
+      ]
+    },
+    {
+      "id": "R123",
+      "source": "A005",
+      "target": "A006",
+      "type": "TRANSFERRED_TO",
+      "frequency": 1,
+      "confidence": 0.93,
+      "sourceSystem": "TRANSACTION",
+      "firstObserved": "2026-08-24T13:45:00",
+      "lastObserved": "2026-08-24T13:45:00",
+      "evidenceIds": [
+        "TXE0401"
+      ]
+    },
+    {
+      "id": "R124",
+      "source": "A005",
+      "target": "A006",
+      "type": "TRANSFERRED_TO",
+      "frequency": 1,
+      "confidence": 0.93,
+      "sourceSystem": "TRANSACTION",
+      "firstObserved": "2026-08-25T14:46:00",
+      "lastObserved": "2026-08-25T14:46:00",
+      "evidenceIds": [
+        "TXE0402"
+      ]
+    },
+    {
+      "id": "R125",
+      "source": "A006",
+      "target": "A007",
+      "type": "TRANSFERRED_TO",
+      "frequency": 1,
+      "confidence": 0.93,
+      "sourceSystem": "TRANSACTION",
+      "firstObserved": "2026-08-25T16:56:00",
+      "lastObserved": "2026-08-25T16:56:00",
+      "evidenceIds": [
+        "TXE0501"
+      ]
+    },
+    {
+      "id": "R126",
+      "source": "A006",
+      "target": "A007",
+      "type": "TRANSFERRED_TO",
+      "frequency": 1,
+      "confidence": 0.93,
+      "sourceSystem": "TRANSACTION",
+      "firstObserved": "2026-08-26T17:57:00",
+      "lastObserved": "2026-08-26T17:57:00",
+      "evidenceIds": [
+        "TXE0502"
+      ]
+    },
+    {
+      "id": "R127",
+      "source": "A007",
+      "target": "A008",
+      "type": "TRANSFERRED_TO",
+      "frequency": 1,
+      "confidence": 0.93,
+      "sourceSystem": "TRANSACTION",
+      "firstObserved": "2026-08-26T19:07:00",
+      "lastObserved": "2026-08-26T19:07:00",
+      "evidenceIds": [
+        "TXE0601"
+      ]
+    },
+    {
+      "id": "R128",
+      "source": "A007",
+      "target": "A008",
+      "type": "TRANSFERRED_TO",
+      "frequency": 1,
+      "confidence": 0.93,
+      "sourceSystem": "TRANSACTION",
+      "firstObserved": "2026-08-27T20:08:00",
+      "lastObserved": "2026-08-27T20:08:00",
+      "evidenceIds": [
+        "TXE0602"
+      ]
+    },
+    {
+      "id": "R129",
+      "source": "A003",
+      "target": "A007",
+      "type": "TRANSFERRED_TO",
+      "frequency": 1,
+      "confidence": 0.93,
+      "sourceSystem": "TRANSACTION",
+      "firstObserved": "2026-08-27T22:18:00",
+      "lastObserved": "2026-08-27T22:18:00",
+      "evidenceIds": [
+        "TXE0701"
+      ]
+    },
+    {
+      "id": "R130",
+      "source": "A004",
+      "target": "A001",
+      "type": "TRANSFERRED_TO",
+      "frequency": 1,
+      "confidence": 0.93,
+      "sourceSystem": "TRANSACTION",
+      "firstObserved": "2026-08-27T02:29:00",
+      "lastObserved": "2026-08-27T02:29:00",
+      "evidenceIds": [
+        "TXE0801"
+      ]
+    },
+    {
+      "id": "R131",
+      "source": "A004",
+      "target": "A001",
+      "type": "TRANSFERRED_TO",
+      "frequency": 1,
+      "confidence": 0.93,
+      "sourceSystem": "TRANSACTION",
+      "firstObserved": "2026-08-27T03:30:00",
+      "lastObserved": "2026-08-27T03:30:00",
+      "evidenceIds": [
+        "TXE0802"
+      ]
+    },
+    {
+      "id": "R132",
+      "source": "A002",
+      "target": "A006",
+      "type": "TRANSFERRED_TO",
+      "frequency": 1,
+      "confidence": 0.93,
+      "sourceSystem": "TRANSACTION",
+      "firstObserved": "2026-08-27T05:40:00",
+      "lastObserved": "2026-08-27T05:40:00",
+      "evidenceIds": [
+        "TXE0901"
+      ]
+    },
+    {
+      "id": "R133",
+      "source": "A002",
+      "target": "A006",
+      "type": "TRANSFERRED_TO",
+      "frequency": 1,
+      "confidence": 0.93,
+      "sourceSystem": "TRANSACTION",
+      "firstObserved": "2026-08-27T06:41:00",
+      "lastObserved": "2026-08-27T06:41:00",
+      "evidenceIds": [
+        "TXE0902"
+      ]
+    },
+    {
+      "id": "R134",
+      "source": "A009",
+      "target": "A004",
+      "type": "TRANSFERRED_TO",
+      "frequency": 1,
+      "confidence": 0.93,
+      "sourceSystem": "TRANSACTION",
+      "firstObserved": "2026-08-27T08:51:00",
+      "lastObserved": "2026-08-27T08:51:00",
+      "evidenceIds": [
+        "TXE1001"
+      ]
+    },
+    {
+      "id": "R135",
+      "source": "A009",
+      "target": "A004",
+      "type": "TRANSFERRED_TO",
+      "frequency": 1,
+      "confidence": 0.93,
+      "sourceSystem": "TRANSACTION",
+      "firstObserved": "2026-08-27T09:52:00",
+      "lastObserved": "2026-08-27T09:52:00",
+      "evidenceIds": [
+        "TXE1002"
+      ]
+    },
+    {
+      "id": "R136",
+      "source": "A010",
+      "target": "A003",
+      "type": "TRANSFERRED_TO",
+      "frequency": 1,
+      "confidence": 0.93,
+      "sourceSystem": "TRANSACTION",
+      "firstObserved": "2026-08-27T11:02:00",
+      "lastObserved": "2026-08-27T11:02:00",
+      "evidenceIds": [
+        "TXE1101"
+      ]
+    }
+  ]
+}

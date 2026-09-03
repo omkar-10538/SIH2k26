@@ -1,0 +1,32 @@
+{
+  "entities.csv": {
+    "key": "entity_id",
+    "purpose": "All graph entities"
+  },
+  "relationships.csv": {
+    "key": "relationship_id",
+    "purpose": "Graph edges; evidence_ids links to evidence.csv"
+  },
+  "events.csv": {
+    "key": "event_id",
+    "purpose": "Chronological activity"
+  },
+  "evidence.csv": {
+    "key": "evidence_id",
+    "purpose": "Evidence records"
+  },
+  "alerts.csv": {
+    "key": "alert_id",
+    "purpose": "Explainable investigation signals"
+  },
+  "network_analytics.csv": {
+    "key": "entity_id",
+    "purpose": "Prototype graph analytics"
+  },
+  "graph.json": {
+    "purpose": "Frontend-ready Cytoscape payload"
+  },
+  "crime_statistics_context.csv": {
+    "purpose": "Aggregate historical crime context; not person-level evidence"
+  }
+}

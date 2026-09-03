@@ -1,0 +1,51 @@
+{
+  "case_id": "24-0817",
+  "title": "Operation Meridian",
+  "status": "ACTIVE",
+  "synthetic": true,
+  "period": {
+    "start": "2026-08-18T00:00:00",
+    "end": "2026-08-28T23:59:59"
+  },
+  "counts": {
+    "persons": 24,
+    "locations": 11,
+    "vehicles": 8,
+    "phones": 13,
+    "accounts": 10,
+    "organizations": 5,
+    "relationships": 136,
+    "events": 96,
+    "evidence": 104,
+    "alerts": 5,
+    "communities": 4,
+    "cdr_rows": 236,
+    "transaction_rows": 22
+  },
+  "scoring_weights": {
+    "centrality": 0.3,
+    "evidence_strength": 0.25,
+    "anomaly": 0.2,
+    "cross_community": 0.15,
+    "recency": 0.1
+  },
+  "crime_statistics_context": {
+    "source_file": "20_Victims_of_rape.csv",
+    "available": true,
+    "rows": 1050,
+    "columns": [
+      "Area_Name",
+      "Year",
+      "Subgroup",
+      "Rape_Cases_Reported",
+      "Victims_Above_50_Yrs",
+      "Victims_Between_10-14_Yrs",
+      "Victims_Between_14-18_Yrs",
+      "Victims_Between_18-30_Yrs",
+      "Victims_Between_30-50_Yrs",
+      "Victims_of_Rape_Total",
+      "Victims_Upto_10_Yrs"
+    ],
+    "purpose": "Aggregated historical crime context; not person-level evidence."
+  }
+}

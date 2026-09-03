@@ -1,0 +1,315 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =============================================================================
+   NEXUS — Multi-Theme Design System
+   3 themes driven by CSS custom properties on [data-theme] attribute
+   (2 dark, 1 light)
+
+   Design rule: the accent colours the *chrome* only. Status colours
+   (success / warning / danger) and the entity palette in src/lib/meta.ts
+   carry meaning, so no accent may sit close to them — otherwise a button
+   reads as an alert and a real alert stops registering.
+   ============================================================================= */
+
+/* ── Theme Tokens ──────────────────────────────────────────────────────────── */
+
+/* 1. Graphite (default) — neutral steel chrome, leaves the colour budget
+      to the data. What serious link-analysis tooling looks like. */
+[data-theme="graphite"] {
+  --nx-bg:          #0f1215;
+  --nx-bg2:         #0a0d10;
+  --nx-panel-bg-solid:  #14181d;
+  --nx-card-bg-solid:   #171c22;
+  --nx-topbar-bg-solid: #12161a;
+  --nx-accent:      #7691a8;
+  --nx-accent-hex:  118,145,168;
+  --nx-accent-40:   rgba(118,145,168,0.40);
+  --nx-accent-30:   rgba(118,145,168,0.30);
+  --nx-accent-20:   rgba(118,145,168,0.20);
+  --nx-accent-15:   rgba(118,145,168,0.15);
+  --nx-accent-12:   rgba(118,145,168,0.12);
+  --nx-text:        #ccd3da;
+  --nx-heading:     #ffffff;
+  --nx-muted:       rgba(204,211,218,0.58);
+  --nx-dim:         rgba(204,211,218,0.32);
+  --nx-border:      rgba(150,168,184,0.20);
+  --nx-success:     #3fb950;
+  --nx-warning:     #d29922;
+  --nx-danger:      #f85149;
+  --nx-map-empty:    rgba(255,255,255,0.045);
+  /* Effects: spotlight tint and the grain texture's strength. Dark themes
+     take more grain than light ones before it reads as dirt. */
+  --fx-spot-tint:    255,255,255;
+  --fx-grain-tex:    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.32'/%3E%3C/svg%3E");
+  --nx-input-bg:    rgba(0,0,0,0.30);
+  --nx-control-bg:  rgba(0,0,0,0.35);
+}
+
+/* 2. Brass — near-black with a muted ochre. Manila folder and brass
+      nameplate, deliberately not hazard yellow. */
+[data-theme="brass"] {
+  --nx-bg:          #0a0908;
+  --nx-bg2:         #070605;
+  --nx-panel-bg-solid:  #131110;
+  --nx-card-bg-solid:   #171412;
+  --nx-topbar-bg-solid: #110f0d;
+  --nx-accent:      #c9922e;
+  --nx-accent-hex:  201,146,46;
+  --nx-accent-40:   rgba(201,146,46,0.40);
+  --nx-accent-30:   rgba(201,146,46,0.30);
+  --nx-accent-20:   rgba(201,146,46,0.48);
+  --nx-accent-15:   rgba(201,146,46,0.15);
+  --nx-accent-12:   rgba(201,146,46,0.12);
+  --nx-text:        #e3dbcd;
+  --nx-heading:     #fdfaf5;
+  --nx-muted:       rgba(227,219,205,0.56);
+  --nx-dim:         rgba(227,219,205,0.30);
+  --nx-border:      rgba(201,146,46,0.22);
+  --nx-success:     #4c9a5b;
+  /* Warning shifts to a clear orange here so it cannot be mistaken for
+     the brass accent. */
+  --nx-warning:     #f97316;
+  --nx-danger:      #ef4444;
+  --nx-map-empty:    rgba(255,255,255,0.04);
+  --fx-spot-tint:    255,235,200;
+  --fx-grain-tex:    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.30'/%3E%3C/svg%3E");
+  --nx-input-bg:    rgba(0,0,0,0.32);
+  --nx-control-bg:  rgba(0,0,0,0.38);
+}
+
+/* 3. Paper (light) — warm off-white stock. Times New Roman headings on
+      this is a printed case file; also the projector- and print-safe one. */
+[data-theme="paper"] {
+  --nx-bg:          #f7f4ed;
+  --nx-bg2:         #efeae0;
+  --nx-panel-bg-solid:  #fffdf8;
+  --nx-card-bg-solid:   #fffdf8;
+  --nx-topbar-bg-solid: #fffdf8;
+  --nx-accent:      #1d3557;
+  --nx-accent-hex:  29,53,87;
+  --nx-accent-40:   rgba(29,53,87,0.40);
+  --nx-accent-30:   rgba(29,53,87,0.30);
+  --nx-accent-20:   rgba(29,53,87,0.20);
+  --nx-accent-15:   rgba(29,53,87,0.15);
+  --nx-accent-12:   rgba(29,53,87,0.12);
+  --nx-text:        #35322b;
+  --nx-heading:     #14130f;
+  --nx-muted:       rgba(53,50,43,0.64);
+  --nx-dim:         rgba(53,50,43,0.40);
+  --nx-border:      rgba(80,72,58,0.22);
+  /* Darker status colours: the bright dark-theme versions are unreadable
+     on a light ground. */
+  --nx-success:     #15803d;
+  --nx-warning:     #b45309;
+  --nx-danger:      #b91c1c;
+  --nx-map-empty:    rgba(29,53,87,0.055);
+  /* Much lighter on paper — noise over a light cream ground reads as dirt
+     long before it reads as texture. */
+  --fx-spot-tint:    29,53,87;
+  --fx-grain-tex:    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.12'/%3E%3C/svg%3E");
+  --nx-input-bg:    rgba(29,53,87,0.05);
+  --nx-control-bg:  rgba(29,53,87,0.20);
+}
+
+/* ── Base Layer ──────────────────────────────────────────────────────────────── */
+@layer base {
+  html {
+    color-scheme: dark;
+    background-color: var(--nx-bg, #0f1215);
+  }
+
+  html[data-theme="paper"] {
+    color-scheme: light;
+  }
+
+  body {
+    background-color: var(--nx-bg, #0f1215);
+    color: var(--nx-text, #ccd3da);
+    font-family: Arial, Helvetica, system-ui, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    min-height: 100vh;
+    overflow: hidden;
+    position: relative;
+  }
+
+  /* ── Scrollbars ────────────────────────────────────────────────── */
+  ::-webkit-scrollbar        { width: 8px; height: 8px; }
+  ::-webkit-scrollbar-track  { background: var(--nx-bg2); }
+  ::-webkit-scrollbar-thumb  {
+    background: var(--nx-border);
+    border-radius: 4px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: var(--nx-accent-40);
+  }
+}
+
+/* ── Component Layer ─────────────────────────────────────────────────────
+   Solid, rounded surfaces. The frosted-glass treatment was removed: it cost
+   a `backdrop-filter` on every card (the most expensive common CSS
+   property, and a real risk next to the Cytoscape canvas) and it required
+   an ambient background wash to be visible at all.
+
+   The `.glass-*` class names are kept as-is. They are referenced across
+   ~30 components and renaming them would be pure churn for no behavioural
+   gain — treat them as "the shared surface classes".
+
+   Two opt-in effects layer on top, both toggled from the Effects menu by
+   `data-fx-*` attributes on <html>:
+
+     spotlight — a soft highlight that tracks the cursor across a card.
+                 Implemented as a background LAYER (not a pseudo-element)
+                 so it always paints behind card content, with no stacking
+                 or pointer-event pitfalls in the components that use it.
+     grain     — a static SVG noise texture. No repaint cost; it is just
+                 another background layer.
+   ───────────────────────────────────────────────────────────────────── */
+
+/* Effect layers default to off; the Effects menu switches them on. */
+:root {
+  --fx-spot-layer:  none;
+  --fx-grain-layer: none;
+  --fx-spot-alpha:  0;
+  --fx-x: 50%;
+  --fx-y: 50%;
+}
+
+:root[data-fx-grain="on"] {
+  --fx-grain-layer: var(--fx-grain-tex);
+}
+
+@layer components {
+  .glass-card {
+    background-color: var(--nx-card-bg-solid);
+    background-image: var(--fx-grain-layer);
+    border: 1px solid var(--nx-border);
+    border-radius: 1.125rem;
+    box-shadow: 0 2px 10px -6px rgba(0,0,0,0.5);
+    transition: border-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
+  }
+
+  /* The spotlight gradient is declared HERE, on the card, not folded into a
+     variable on :root. A var() inside a custom property is substituted at
+     the element that DECLARES it — so an alpha defined at :root would bake
+     in :root's value (0) and inherit down already-resolved, and the
+     highlight would never appear. Declaring the gradient on .glass-card
+     means --fx-x/--fx-y/--fx-spot-alpha all resolve per card.
+
+     The cursor position is written per-card by EffectsContext; the alpha
+     lifts only while the pointer is over this card, so the highlight shows
+     where the cursor is rather than on every card at once. */
+  :root[data-fx-spotlight="on"] .glass-card {
+    background-image:
+      radial-gradient(
+        circle 240px at var(--fx-x) var(--fx-y),
+        rgba(var(--fx-spot-tint), var(--fx-spot-alpha)),
+        transparent 72%
+      ),
+      var(--fx-grain-layer);
+  }
+
+  :root[data-fx-spotlight="on"] .glass-card:hover {
+    --fx-spot-alpha: 0.10;
+  }
+
+  .glass-card:hover {
+    border-color: var(--nx-accent-30);
+    transform: translateY(-1px);
+    box-shadow: 0 8px 22px -10px rgba(0,0,0,0.55);
+  }
+
+  .glass-panel {
+    background-color: var(--nx-panel-bg-solid);
+    background-image: var(--fx-grain-layer);
+    border-right: 1px solid var(--nx-border);
+  }
+
+  .glass-topbar {
+    background-color: var(--nx-topbar-bg-solid);
+    background-image: var(--fx-grain-layer);
+    border-bottom: 1px solid var(--nx-border);
+  }
+
+  /* Reduced-motion users keep the surfaces, lose the lift. */
+  @media (prefers-reduced-motion: reduce) {
+    .glass-card, .glass-card:hover { transform: none; transition: none; }
+  }
+
+  .cyan-glow {
+    box-shadow: none;
+  }
+
+  .pulse-dot {
+    animation: pulseAccent 2s ease-in-out infinite;
+  }
+
+  @keyframes pulseAccent {
+    0%, 100% { opacity: 1; }
+    50%       { opacity: 0.35; }
+  }
+
+  /* Small status pill — the one deliberate place that keeps a tracked,
+     upper-case treatment, so it reads as an intentional accent rather
+     than the default voice of every label on the page. */
+  .cyber-badge {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 0.7rem;
+    letter-spacing: 0.05em;
+    font-weight: 700;
+    text-transform: uppercase;
+  }
+}
+
+/* ── Cytoscape container reset ──────────────────────────────────────────── */
+.cy-container {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+/* ── Drawer slide-in ─────────────────────────────────────────────────────── */
+@keyframes slideInRight {
+  from { transform: translateX(100%); opacity: 0.8; }
+  to   { transform: translateX(0);    opacity: 1;   }
+}
+
+.animate-slide-in-right {
+  animation: slideInRight 0.25s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* ── Scrollbar-none utility ─────────────────────────────────────────────── */
+.scrollbar-none::-webkit-scrollbar { display: none; }
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* ── Ensure all page content sits above pseudo-element layers ─────────── */
+#root {
+  position: relative;
+  z-index: 2;
+}
+
+/* ── Active sidebar item indicator ─────────────────────────────────────── */
+.active-nav-item::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(180deg, transparent, var(--nx-accent), transparent);
+  border-radius: 0 2px 2px 0;
+}
+
+/* ── Input focus glow ─────────────────────────────────────────────────── */
+input:focus, textarea:focus, select:focus {
+  outline: none;
+  border-color: var(--nx-accent-40) !important;
+  box-shadow: 0 0 0 2px var(--nx-accent-12);
+}

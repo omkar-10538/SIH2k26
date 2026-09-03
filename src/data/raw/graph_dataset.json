@@ -1,0 +1,1542 @@
+{
+  "cases": [
+    {
+      "case_id": "CASE001",
+      "case_name": "Dharmasthala Investigation",
+      "state": "Karnataka",
+      "district_or_city": "Dakshina Kannada",
+      "crime_category": "Alleged mass-burial / sexual-violence investigation",
+      "incident_start": "2025-07",
+      "incident_end": "2026-08-29",
+      "status": "SIT investigation / judicial scrutiny"
+    },
+    {
+      "case_id": "CASE002",
+      "case_name": "Varanasi Multi-Accused Sexual-Assault Case",
+      "state": "Uttar Pradesh",
+      "district_or_city": "Varanasi",
+      "crime_category": "Alleged gang rape / sexual assault",
+      "incident_start": "2025-03-29",
+      "incident_end": "2025-04-04",
+      "status": "SIT investigation / proceedings"
+    },
+    {
+      "case_id": "CASE003",
+      "case_name": "Jiribam Killings",
+      "state": "Manipur",
+      "district_or_city": "Jiribam",
+      "crime_category": "Abduction and killing of six civilians",
+      "incident_start": "2024-11-11",
+      "incident_end": "2024-11-11",
+      "status": "NIA chargesheet filed; court proceedings"
+    },
+    {
+      "case_id": "CASE004",
+      "case_name": "RG Kar Rape and Murder Case",
+      "state": "West Bengal",
+      "district_or_city": "Kolkata",
+      "crime_category": "Rape and murder",
+      "incident_start": "2024-08-09",
+      "incident_end": "2024-08-09",
+      "status": "Conviction; connected proceedings"
+    },
+    {
+      "case_id": "CASE005",
+      "case_name": "Pune Bopdev Ghat Case",
+      "state": "Maharashtra",
+      "district_or_city": "Pune",
+      "crime_category": "Alleged gang rape and robbery",
+      "incident_start": "2024-10-03",
+      "incident_end": "2024-10-03",
+      "status": "Trial ongoing"
+    }
+  ],
+  "people": [
+    {
+      "person_id": "P001",
+      "case_id": "CASE001",
+      "public_name": "C N Chinnayya / C N Chinnaiah",
+      "alias": "C N Chinnaiah",
+      "role": "complainant",
+      "legal_status": "complainant; later accused in perjury-related proceedings",
+      "identity_status": "publicly reported"
+    },
+    {
+      "person_id": "P002",
+      "case_id": "CASE001",
+      "public_name": "Mahesh Shetty Timarody",
+      "alias": "Mahesh Shetty Timarody",
+      "role": "person named in earlier SIT report",
+      "legal_status": "perjury/criminal-offence allegations reported; not a conviction",
+      "identity_status": "publicly reported"
+    },
+    {
+      "person_id": "P003",
+      "case_id": "CASE001",
+      "public_name": "Girish Mattannavar",
+      "alias": "Girish Mattannavar",
+      "role": "person named in earlier SIT report",
+      "legal_status": "perjury/criminal-offence allegations reported; not a conviction",
+      "identity_status": "publicly reported"
+    },
+    {
+      "person_id": "P004",
+      "case_id": "CASE001",
+      "public_name": "Jayanth T",
+      "alias": "Jayanth T",
+      "role": "person named in earlier SIT report",
+      "legal_status": "perjury/criminal-offence allegations reported; not a conviction",
+      "identity_status": "publicly reported"
+    },
+    {
+      "person_id": "P005",
+      "case_id": "CASE001",
+      "public_name": "Vittal Gowda",
+      "alias": "Vittal Gowda",
+      "role": "person named in earlier SIT report",
+      "legal_status": "perjury/criminal-offence allegations reported; not a conviction",
+      "identity_status": "publicly reported"
+    },
+    {
+      "person_id": "P006",
+      "case_id": "CASE001",
+      "public_name": "Sujatha Bhat",
+      "alias": "Sujatha Bhat",
+      "role": "person named in earlier SIT report",
+      "legal_status": "perjury/criminal-offence allegations reported; not a conviction",
+      "identity_status": "publicly reported"
+    },
+    {
+      "person_id": "P007",
+      "case_id": "CASE001",
+      "public_name": "C A Simon",
+      "alias": "C A Simon",
+      "role": "SIT officer / SP",
+      "legal_status": "investigating officer",
+      "identity_status": "publicly reported"
+    },
+    {
+      "person_id": "P008",
+      "case_id": "CASE001",
+      "public_name": "Pronab Mohanty",
+      "alias": "Pronab Mohanty",
+      "role": "SIT/DGP leadership",
+      "legal_status": "SIT formation leadership reported",
+      "identity_status": "publicly reported"
+    },
+    {
+      "person_id": "P009",
+      "case_id": "CASE002",
+      "public_name": "SURVIVOR-001",
+      "alias": "SURVIVOR-001",
+      "role": "survivor",
+      "legal_status": "protected; allegation source",
+      "identity_status": "protected"
+    },
+    {
+      "person_id": "P010",
+      "case_id": "CASE002",
+      "public_name": "Raj Vishwakarma",
+      "alias": "Raj Vishwakarma",
+      "role": "accused",
+      "legal_status": "arrested/reported accused status; not conviction",
+      "identity_status": "publicly reported"
+    },
+    {
+      "person_id": "P011",
+      "case_id": "CASE002",
+      "public_name": "Ayush Dhoosia",
+      "alias": "Ayush Dhoosia",
+      "role": "accused",
+      "legal_status": "reported accused status; verify latest court status",
+      "identity_status": "publicly reported"
+    },
+    {
+      "person_id": "P012",
+      "case_id": "CASE002",
+      "public_name": "Sajid",
+      "alias": "Sajid",
+      "role": "accused",
+      "legal_status": "reported accused status; verify latest court status",
+      "identity_status": "publicly reported"
+    },
+    {
+      "person_id": "P013",
+      "case_id": "CASE002",
+      "public_name": "Suhail Sheikh",
+      "alias": "Suhail Sheikh",
+      "role": "accused",
+      "legal_status": "reported accused status; verify latest court status",
+      "identity_status": "publicly reported"
+    },
+    {
+      "person_id": "P014",
+      "case_id": "CASE002",
+      "public_name": "Danish Ali",
+      "alias": "Danish Ali",
+      "role": "accused",
+      "legal_status": "reported accused status; verify latest court status",
+      "identity_status": "publicly reported"
+    },
+    {
+      "person_id": "P015",
+      "case_id": "CASE002",
+      "public_name": "Imran Ahmed",
+      "alias": "Imran Ahmed",
+      "role": "accused",
+      "legal_status": "reported accused status; verify latest court status",
+      "identity_status": "publicly reported"
+    },
+    {
+      "person_id": "P016",
+      "case_id": "CASE002",
+      "public_name": "Shabbir Alam alias Sameer Ahmed",
+      "alias": "Shabbir Alam; Sameer Ahmed",
+      "role": "accused",
+      "legal_status": "reported accused status; alias resolution required",
+      "identity_status": "publicly reported"
+    },
+    {
+      "person_id": "P017",
+      "case_id": "CASE002",
+      "public_name": "Sohail Khan",
+      "alias": "Sohail Khan",
+      "role": "accused",
+      "legal_status": "reported accused status; verify latest court status",
+      "identity_status": "publicly reported"
+    },
+    {
+      "person_id": "P018",
+      "case_id": "CASE002",
+      "public_name": "Anmol Gupta",
+      "alias": "Anmol Gupta",
+      "role": "accused",
+      "legal_status": "reported accused status; verify latest court status",
+      "identity_status": "publicly reported"
+    },
+    {
+      "person_id": "P019",
+      "case_id": "CASE002",
+      "public_name": "Shahbaj",
+      "alias": "Shahbaj",
+      "role": "accused",
+      "legal_status": "reported accused/arrest status",
+      "identity_status": "publicly reported"
+    },
+    {
+      "person_id": "P020",
+      "case_id": "CASE002",
+      "public_name": "Zahir",
+      "alias": "Zahir",
+      "role": "accused",
+      "legal_status": "reported accused status; verify latest court status",
+      "identity_status": "publicly reported"
+    },
+    {
+      "person_id": "P021",
+      "case_id": "CASE002",
+      "public_name": "Jaib",
+      "alias": "Jaib",
+      "role": "accused",
+      "legal_status": "reported accused status; verify latest court status",
+      "identity_status": "publicly reported"
+    },
+    {
+      "person_id": "P022",
+      "case_id": "CASE002",
+      "public_name": "Aman",
+      "alias": "Aman",
+      "role": "accused",
+      "legal_status": "reported accused status; verify latest court status",
+      "identity_status": "publicly reported"
+    },
+    {
+      "person_id": "P023",
+      "case_id": "CASE002",
+      "public_name": "Raj Khan",
+      "alias": "Raj Khan",
+      "role": "accused",
+      "legal_status": "arrested; total arrests reported at 14 by Apr 16/17",
+      "identity_status": "publicly reported"
+    },
+    {
+      "person_id": "P024",
+      "case_id": "CASE003",
+      "public_name": "JIRIBAM-V01",
+      "alias": "protected",
+      "role": "victim",
+      "legal_status": "protected identifier",
+      "identity_status": "protected"
+    },
+    {
+      "person_id": "P025",
+      "case_id": "CASE003",
+      "public_name": "JIRIBAM-V02",
+      "alias": "protected",
+      "role": "victim",
+      "legal_status": "protected identifier",
+      "identity_status": "protected"
+    },
+    {
+      "person_id": "P026",
+      "case_id": "CASE003",
+      "public_name": "JIRIBAM-V03",
+      "alias": "protected",
+      "role": "victim",
+      "legal_status": "protected",
+      "identity_status": "protected"
+    },
+    {
+      "person_id": "P027",
+      "case_id": "CASE003",
+      "public_name": "JIRIBAM-V04",
+      "alias": "protected",
+      "role": "victim",
+      "legal_status": "child; protected identifier",
+      "identity_status": "protected"
+    },
+    {
+      "person_id": "P028",
+      "case_id": "CASE003",
+      "public_name": "JIRIBAM-V05",
+      "alias": "protected",
+      "role": "victim",
+      "legal_status": "child; protected identifier",
+      "identity_status": "protected"
+    },
+    {
+      "person_id": "P029",
+      "case_id": "CASE003",
+      "public_name": "JIRIBAM-V06",
+      "alias": "protected",
+      "role": "victim",
+      "legal_status": "infant; protected identifier",
+      "identity_status": "protected"
+    },
+    {
+      "person_id": "P030",
+      "case_id": "CASE003",
+      "public_name": "Thanglienlal Hmar alias Boya",
+      "alias": "Thanglienlal Hmar; Boya",
+      "role": "accused",
+      "legal_status": "chargesheeted; not convicted",
+      "identity_status": "publicly reported"
+    },
+    {
+      "person_id": "P031",
+      "case_id": "CASE003",
+      "public_name": "Lalrosang Hmar alias Rosang",
+      "alias": "Lalrosang Hmar; Rosang",
+      "role": "accused",
+      "legal_status": "chargesheeted; not convicted",
+      "identity_status": "publicly reported"
+    },
+    {
+      "person_id": "P032",
+      "case_id": "CASE003",
+      "public_name": "Khopuimoi Hmar alias Puia",
+      "alias": "Khopuimoi Hmar; Puia",
+      "role": "accused",
+      "legal_status": "chargesheeted; not convicted",
+      "identity_status": "publicly reported"
+    },
+    {
+      "person_id": "P033",
+      "case_id": "CASE004",
+      "public_name": "RGKAR-V01",
+      "alias": "protected",
+      "role": "victim",
+      "legal_status": "protected identifier",
+      "identity_status": "protected"
+    },
+    {
+      "person_id": "P034",
+      "case_id": "CASE004",
+      "public_name": "Sanjay Roy",
+      "alias": "Sanjay Roy",
+      "role": "accused/convict",
+      "legal_status": "convicted and sentenced by trial court; appellate/connected proceedings tracked separately",
+      "identity_status": "publicly reported/court judgment"
+    },
+    {
+      "person_id": "P035",
+      "case_id": "CASE005",
+      "public_name": "BOPDEV-V01",
+      "alias": "protected",
+      "role": "survivor",
+      "legal_status": "protected identifier",
+      "identity_status": "protected"
+    },
+    {
+      "person_id": "P036",
+      "case_id": "CASE005",
+      "public_name": "BOPDEV-W01",
+      "alias": "protected",
+      "role": "witness/friend",
+      "legal_status": "protected identifier",
+      "identity_status": "protected"
+    },
+    {
+      "person_id": "P037",
+      "case_id": "CASE005",
+      "public_name": "Chandrakumar Ravi Prasad Kanojia",
+      "alias": "Chandrakumar Ravi Prasad Kanojia",
+      "role": "accused",
+      "legal_status": "arrested; trial status ongoing",
+      "identity_status": "publicly reported"
+    },
+    {
+      "person_id": "P038",
+      "case_id": "CASE005",
+      "public_name": "Akhtar Babu Shaikh",
+      "alias": "Akhtar Babu Shaikh",
+      "role": "accused",
+      "legal_status": "arrested; trial status ongoing",
+      "identity_status": "publicly reported"
+    },
+    {
+      "person_id": "P039",
+      "case_id": "CASE005",
+      "public_name": "Suraj alias Bapu Gosavi",
+      "alias": "Suraj; Bapu Gosavi",
+      "role": "accused",
+      "legal_status": "arrested 26 Apr 2025; trial status ongoing",
+      "identity_status": "publicly reported"
+    }
+  ],
+  "organizations": [
+    {
+      "org_id": "ORG001",
+      "case_id": "CASE001",
+      "name": "Karnataka SIT",
+      "type": "investigation_agency"
+    },
+    {
+      "org_id": "ORG002",
+      "case_id": "CASE001",
+      "name": "Dharmasthala Police Station",
+      "type": "police"
+    },
+    {
+      "org_id": "ORG003",
+      "case_id": "CASE001",
+      "name": "Belthangady court",
+      "type": "court"
+    },
+    {
+      "org_id": "ORG004",
+      "case_id": "CASE002",
+      "name": "Varanasi Police",
+      "type": "police"
+    },
+    {
+      "org_id": "ORG005",
+      "case_id": "CASE002",
+      "name": "Varanasi SIT",
+      "type": "investigation_team"
+    },
+    {
+      "org_id": "ORG006",
+      "case_id": "CASE003",
+      "name": "National Investigation Agency",
+      "type": "investigation_agency"
+    },
+    {
+      "org_id": "ORG007",
+      "case_id": "CASE003",
+      "name": "Special NIA Court-I, Manipur",
+      "type": "court"
+    },
+    {
+      "org_id": "ORG008",
+      "case_id": "CASE004",
+      "name": "Central Bureau of Investigation",
+      "type": "investigation_agency"
+    },
+    {
+      "org_id": "ORG009",
+      "case_id": "CASE004",
+      "name": "Sealdah court",
+      "type": "court"
+    },
+    {
+      "org_id": "ORG010",
+      "case_id": "CASE005",
+      "name": "Pune City Police / Crime Branch",
+      "type": "police"
+    },
+    {
+      "org_id": "ORG011",
+      "case_id": "CASE005",
+      "name": "Pune Rural Police",
+      "type": "police_assistance"
+    }
+  ],
+  "locations": [
+    {
+      "location_id": "LOC001",
+      "case_id": "CASE001",
+      "name": "Dharmasthala",
+      "city": "Dharmasthala",
+      "district": "Dakshina Kannada",
+      "state": "Karnataka",
+      "notes": "17 alleged burial locations were examined; exact coordinates not included"
+    },
+    {
+      "location_id": "LOC002",
+      "case_id": "CASE001",
+      "name": "Belthangady court",
+      "city": "Belthangady",
+      "district": "Dakshina Kannada",
+      "state": "Karnataka",
+      "notes": "Judicial venue"
+    },
+    {
+      "location_id": "LOC003",
+      "case_id": "CASE002",
+      "name": "Varanasi",
+      "city": "Varanasi",
+      "district": "Varanasi",
+      "state": "Uttar Pradesh",
+      "notes": "Multiple locations reported; exact public location set should be sourced before use"
+    },
+    {
+      "location_id": "LOC004",
+      "case_id": "CASE003",
+      "name": "Jakuradhor Karong",
+      "city": "Jiribam",
+      "district": "Jiribam",
+      "state": "Manipur",
+      "notes": "Reported abduction area"
+    },
+    {
+      "location_id": "LOC005",
+      "case_id": "CASE003",
+      "name": "Barak River recovery area",
+      "city": "Jiribam / Assam-Manipur boundary",
+      "district": "Jiribam",
+      "state": "Manipur/Assam border",
+      "notes": "Reported recovery area"
+    },
+    {
+      "location_id": "LOC006",
+      "case_id": "CASE004",
+      "name": "RG Kar Medical College and Hospital",
+      "city": "Kolkata",
+      "district": "Kolkata",
+      "state": "West Bengal",
+      "notes": "Crime/investigation site"
+    },
+    {
+      "location_id": "LOC007",
+      "case_id": "CASE004",
+      "name": "Sealdah court",
+      "city": "Kolkata",
+      "district": "Kolkata",
+      "state": "West Bengal",
+      "notes": "Trial court"
+    },
+    {
+      "location_id": "LOC008",
+      "case_id": "CASE005",
+      "name": "Bopdev Ghat",
+      "city": "Pune",
+      "district": "Pune",
+      "state": "Maharashtra",
+      "notes": "Reported incident location"
+    },
+    {
+      "location_id": "LOC009",
+      "case_id": "CASE005",
+      "name": "Akluj bus stand",
+      "city": "Akluj",
+      "district": "Solapur",
+      "state": "Maharashtra",
+      "notes": "Reported third-accused arrest location"
+    }
+  ],
+  "events": [
+    {
+      "event_id": "E001",
+      "case_id": "CASE001",
+      "event_type": "Complaint/FIR",
+      "date": "2025-07",
+      "description": "Dharmasthala police case registered following complaint by C N Chinnayya",
+      "primary_person_id": "P001",
+      "location_id": "LOC001"
+    },
+    {
+      "event_id": "E002",
+      "case_id": "CASE001",
+      "event_type": "SIT formed",
+      "date": "2025-07",
+      "description": "Karnataka government formed SIT",
+      "primary_person_id": "P008",
+      "location_id": "LOC001"
+    },
+    {
+      "event_id": "E003",
+      "case_id": "CASE001",
+      "event_type": "Site identification",
+      "date": "2025",
+      "description": "Complainant identified 17 alleged burial locations",
+      "primary_person_id": "P001",
+      "location_id": "LOC001"
+    },
+    {
+      "event_id": "E004",
+      "case_id": "CASE001",
+      "event_type": "Earlier SIT report",
+      "date": "2025-11",
+      "description": "Earlier 3,923-page report submitted to court",
+      "primary_person_id": "P007",
+      "location_id": "LOC002"
+    },
+    {
+      "event_id": "E005",
+      "case_id": "CASE001",
+      "event_type": "Final report filed",
+      "date": "2026-07-15",
+      "description": "SIT submitted 7,005-page final report with witness/forensic/digital material",
+      "primary_person_id": "P007",
+      "location_id": "LOC002"
+    },
+    {
+      "event_id": "E006",
+      "case_id": "CASE002",
+      "event_type": "Survivor left home",
+      "date": "2025-03-29",
+      "description": "Beginning of reported incident/disappearance window",
+      "primary_person_id": "P009",
+      "location_id": "LOC003"
+    },
+    {
+      "event_id": "E007",
+      "case_id": "CASE002",
+      "event_type": "Survivor returned",
+      "date": "2025-04-04",
+      "description": "End of reported incident/disappearance window",
+      "primary_person_id": "P009",
+      "location_id": "LOC003"
+    },
+    {
+      "event_id": "E008",
+      "case_id": "CASE002",
+      "event_type": "FIR/complaint",
+      "date": "2025-04-05",
+      "description": "Family complaint reported; FIR against 23 men followed",
+      "primary_person_id": "P009",
+      "location_id": "LOC003"
+    },
+    {
+      "event_id": "E009",
+      "case_id": "CASE002",
+      "event_type": "Arrest wave",
+      "date": "2025-04-07/11",
+      "description": "Multiple accused arrested",
+      "primary_person_id": "P010",
+      "location_id": "LOC003"
+    },
+    {
+      "event_id": "E010",
+      "case_id": "CASE002",
+      "event_type": "14th arrest",
+      "date": "2025-04-15",
+      "description": "Raj Khan arrested; total arrests reported at 14 by Apr 16/17",
+      "primary_person_id": "P023",
+      "location_id": "LOC003"
+    },
+    {
+      "event_id": "E011",
+      "case_id": "CASE002",
+      "event_type": "SIT formed",
+      "date": "2025-04-17",
+      "description": "Commissioner constituted SIT",
+      "primary_person_id": "P023",
+      "location_id": "LOC003"
+    },
+    {
+      "event_id": "E012",
+      "case_id": "CASE002",
+      "event_type": "SIT report",
+      "date": "2025-06-26",
+      "description": "SIT report discussed survivor statement and compiled CDR, CCTV and witness/accused/family statements",
+      "primary_person_id": "P009",
+      "location_id": "LOC003"
+    },
+    {
+      "event_id": "E013",
+      "case_id": "CASE003",
+      "event_type": "Abduction",
+      "date": "2024-11-11",
+      "description": "Six family members abducted from Jakuradhor Karong area",
+      "primary_person_id": "P024",
+      "location_id": "LOC004"
+    },
+    {
+      "event_id": "E014",
+      "case_id": "CASE003",
+      "event_type": "Recovery",
+      "date": "2024-11",
+      "description": "Bodies later recovered from Barak River area",
+      "primary_person_id": "P024",
+      "location_id": "LOC005"
+    },
+    {
+      "event_id": "E015",
+      "case_id": "CASE003",
+      "event_type": "NIA chargesheet",
+      "date": "2026-01-23",
+      "description": "Chargesheet filed against three accused",
+      "primary_person_id": "P030",
+      "location_id": "LOC007"
+    },
+    {
+      "event_id": "E016",
+      "case_id": "CASE003",
+      "event_type": "Court cognisance",
+      "date": "2026-01-29",
+      "description": "Special NIA Court took cognisance of chargesheet",
+      "primary_person_id": "P030",
+      "location_id": "LOC007"
+    },
+    {
+      "event_id": "E017",
+      "case_id": "CASE004",
+      "event_type": "Incident",
+      "date": "2024-08-09",
+      "description": "Rape and murder at RG Kar hospital",
+      "primary_person_id": "P033",
+      "location_id": "LOC006"
+    },
+    {
+      "event_id": "E018",
+      "case_id": "CASE004",
+      "event_type": "Arrest",
+      "date": "2024-08-10",
+      "description": "Sanjay Roy arrested",
+      "primary_person_id": "P034",
+      "location_id": "LOC006"
+    },
+    {
+      "event_id": "E019",
+      "case_id": "CASE004",
+      "event_type": "CBI transfer",
+      "date": "2024-08-13",
+      "description": "Calcutta High Court transferred investigation to CBI",
+      "primary_person_id": "P034",
+      "location_id": "LOC007"
+    },
+    {
+      "event_id": "E020",
+      "case_id": "CASE004",
+      "event_type": "Conviction",
+      "date": "2025-01-18",
+      "description": "Trial court convicted Sanjay Roy",
+      "primary_person_id": "P034",
+      "location_id": "LOC007"
+    },
+    {
+      "event_id": "E021",
+      "case_id": "CASE004",
+      "event_type": "Sentence",
+      "date": "2025-01-20",
+      "description": "Trial court imposed sentence",
+      "primary_person_id": "P034",
+      "location_id": "LOC007"
+    },
+    {
+      "event_id": "E022",
+      "case_id": "CASE005",
+      "event_type": "Incident",
+      "date": "2024-10-03",
+      "description": "Reported gang rape/robbery incident at Bopdev Ghat",
+      "primary_person_id": "P035",
+      "location_id": "LOC008"
+    },
+    {
+      "event_id": "E023",
+      "case_id": "CASE005",
+      "event_type": "First arrest",
+      "date": "2024-10-11",
+      "description": "Chandrakumar Kanojia arrested",
+      "primary_person_id": "P037",
+      "location_id": "LOC008"
+    },
+    {
+      "event_id": "E024",
+      "case_id": "CASE005",
+      "event_type": "Second arrest",
+      "date": "2024-10-14",
+      "description": "Akhtar Babu Shaikh arrested",
+      "primary_person_id": "P038",
+      "location_id": "LOC008"
+    },
+    {
+      "event_id": "E025",
+      "case_id": "CASE005",
+      "event_type": "Chargesheet",
+      "date": "2024-12-02",
+      "description": "Chargesheet against first two accused reported",
+      "primary_person_id": "P037",
+      "location_id": "LOC007"
+    },
+    {
+      "event_id": "E026",
+      "case_id": "CASE005",
+      "event_type": "Third arrest",
+      "date": "2025-04-26",
+      "description": "Suraj/Bapu Gosavi arrested at Akluj",
+      "primary_person_id": "P039",
+      "location_id": "LOC009"
+    },
+    {
+      "event_id": "E027",
+      "case_id": "CASE005",
+      "event_type": "Trial/evidence",
+      "date": "2026-05-30",
+      "description": "In-camera trial/evidence proceedings reported",
+      "primary_person_id": "P035",
+      "location_id": "LOC007"
+    }
+  ],
+  "evidence": [
+    {
+      "evidence_id": "EV001",
+      "case_id": "CASE001",
+      "type": "Witness statements",
+      "description": "Statements from about 255 witnesses reported in final report",
+      "related_person_id": "P007",
+      "verification": "source-backed"
+    },
+    {
+      "evidence_id": "EV002",
+      "case_id": "CASE001",
+      "type": "FSL reports",
+      "description": "Forensic Science Laboratory reports included in final report",
+      "related_person_id": "P007",
+      "verification": "source-backed"
+    },
+    {
+      "evidence_id": "EV003",
+      "case_id": "CASE001",
+      "type": "Video-recorded statements",
+      "description": "4TB hard disk reported to contain video-recorded witness statements",
+      "related_person_id": "P007",
+      "verification": "source-backed"
+    },
+    {
+      "evidence_id": "EV004",
+      "case_id": "CASE001",
+      "type": "Skeletal/bone evidence",
+      "description": "Skeletal remains/bones reported among forensic material",
+      "related_person_id": "P007",
+      "verification": "source-backed"
+    },
+    {
+      "evidence_id": "EV005",
+      "case_id": "CASE002",
+      "type": "Medical records",
+      "description": "Medical records examined by SIT",
+      "related_person_id": "P009",
+      "verification": "source-backed"
+    },
+    {
+      "evidence_id": "EV006",
+      "case_id": "CASE002",
+      "type": "CCTV",
+      "description": "CCTV footage examined/compiled by investigators",
+      "related_person_id": "P009",
+      "verification": "source-backed"
+    },
+    {
+      "evidence_id": "EV007",
+      "case_id": "CASE002",
+      "type": "CDR metadata",
+      "description": "Call-detail records compiled for various persons",
+      "related_person_id": "P009",
+      "verification": "source-backed"
+    },
+    {
+      "evidence_id": "EV008",
+      "case_id": "CASE002",
+      "type": "Statements",
+      "description": "Survivor, accused, witnesses and family statements examined",
+      "related_person_id": "P009",
+      "verification": "source-backed"
+    },
+    {
+      "evidence_id": "EV009",
+      "case_id": "CASE002",
+      "type": "Instagram/IP information",
+      "description": "Instagram/IP-related evidence reported as examined",
+      "related_person_id": "P009",
+      "verification": "source-backed"
+    },
+    {
+      "evidence_id": "EV010",
+      "case_id": "CASE003",
+      "type": "Chargesheet",
+      "description": "NIA chargesheet against three accused",
+      "related_person_id": "P030",
+      "verification": "source-backed"
+    },
+    {
+      "evidence_id": "EV011",
+      "case_id": "CASE003",
+      "type": "Court case file",
+      "description": "Special NIA Court proceedings/cognisance",
+      "related_person_id": "P030",
+      "verification": "source-backed"
+    },
+    {
+      "evidence_id": "EV012",
+      "case_id": "CASE004",
+      "type": "CCTV footage",
+      "description": "Used during investigation to identify Sanjay Roy",
+      "related_person_id": "P034",
+      "verification": "source-backed; court judgment"
+    },
+    {
+      "evidence_id": "EV013",
+      "case_id": "CASE004",
+      "type": "DNA profiling",
+      "description": "Blood sample and DNA profiling evidence",
+      "related_person_id": "P034",
+      "verification": "source-backed; court judgment"
+    },
+    {
+      "evidence_id": "EV014",
+      "case_id": "CASE004",
+      "type": "CFSL forensic reports",
+      "description": "Exhibits sent for forensic examination",
+      "related_person_id": "P034",
+      "verification": "source-backed; court judgment"
+    },
+    {
+      "evidence_id": "EV015",
+      "case_id": "CASE004",
+      "type": "Toxicology report",
+      "description": "Toxicology report received during investigation",
+      "related_person_id": "P034",
+      "verification": "source-backed; court judgment"
+    },
+    {
+      "evidence_id": "EV016",
+      "case_id": "CASE004",
+      "type": "Electronic-device examination",
+      "description": "Mobile phone, earphone, laptop/hard-disc examination",
+      "related_person_id": "P034",
+      "verification": "source-backed; court judgment"
+    },
+    {
+      "evidence_id": "EV017",
+      "case_id": "CASE004",
+      "type": "Duty roster",
+      "description": "Hospital staff duty roster collected and proved",
+      "related_person_id": "P034",
+      "verification": "source-backed; court judgment"
+    },
+    {
+      "evidence_id": "EV018",
+      "case_id": "CASE004",
+      "type": "CDR and subscriber form",
+      "description": "CDR and Customer Application Form collected for accused mobile number",
+      "related_person_id": "P034",
+      "verification": "source-backed; court judgment"
+    },
+    {
+      "evidence_id": "EV019",
+      "case_id": "CASE005",
+      "type": "CCTV footage",
+      "description": "Large-area CCTV review reported",
+      "related_person_id": "P037",
+      "verification": "source-backed"
+    },
+    {
+      "evidence_id": "EV020",
+      "case_id": "CASE005",
+      "type": "Identification parade",
+      "description": "First two accused identified in test identification parade, as reported",
+      "related_person_id": "P037",
+      "verification": "source-backed"
+    },
+    {
+      "evidence_id": "EV021",
+      "case_id": "CASE005",
+      "type": "Phone/CDR investigation",
+      "description": "Phone-call investigation used to trace suspects, as reported",
+      "related_person_id": "P037",
+      "verification": "source-backed"
+    },
+    {
+      "evidence_id": "EV022",
+      "case_id": "CASE005",
+      "type": "Forensic samples",
+      "description": "Forensic examination of biological/physical samples reported",
+      "related_person_id": "P037",
+      "verification": "source-backed"
+    },
+    {
+      "evidence_id": "EV023",
+      "case_id": "CASE005",
+      "type": "Property/equipment recovery",
+      "description": "Recovery of property and objects reported",
+      "related_person_id": "P037",
+      "verification": "source-backed"
+    }
+  ],
+  "relationships": [
+    {
+      "relationship_id": "R001",
+      "source_id": "P001",
+      "relationship_type": "COMPLAINANT_IN",
+      "target_id": "CASE001",
+      "verification": "source-backed",
+      "source_note": "Source: Indian Express/New Indian Express, July 2026",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R002",
+      "source_id": "P007",
+      "relationship_type": "INVESTIGATES",
+      "target_id": "CASE001",
+      "verification": "source-backed",
+      "source_note": "Final-report reporting",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R003",
+      "source_id": "P008",
+      "relationship_type": "LED_SIT_FOR",
+      "target_id": "CASE001",
+      "verification": "source-backed",
+      "source_note": "SIT formation reporting",
+      "confidence": "medium"
+    },
+    {
+      "relationship_id": "R004",
+      "source_id": "P009",
+      "relationship_type": "SURVIVOR_IN",
+      "target_id": "CASE002",
+      "verification": "source-backed",
+      "source_note": "SIT/news reporting",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R005",
+      "source_id": "P010",
+      "relationship_type": "ACCUSED_IN",
+      "target_id": "CASE002",
+      "verification": "source-backed",
+      "source_note": "FIR/arrest reporting",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R006",
+      "source_id": "P023",
+      "relationship_type": "ACCUSED_IN",
+      "target_id": "CASE002",
+      "verification": "source-backed",
+      "source_note": "14th-arrest reporting",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R007",
+      "source_id": "P023",
+      "relationship_type": "ARRESTED_IN",
+      "target_id": "CASE002",
+      "verification": "source-backed",
+      "source_note": "Arrest reported Apr 16/17 2025",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R008",
+      "source_id": "P030",
+      "relationship_type": "CHARGESHEETED_IN",
+      "target_id": "CASE003",
+      "verification": "source-backed",
+      "source_note": "NIA chargesheet reporting",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R009",
+      "source_id": "P031",
+      "relationship_type": "CHARGESHEETED_IN",
+      "target_id": "CASE003",
+      "verification": "source-backed",
+      "source_note": "NIA chargesheet reporting",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R010",
+      "source_id": "P032",
+      "relationship_type": "CHARGESHEETED_IN",
+      "target_id": "CASE003",
+      "verification": "source-backed",
+      "source_note": "NIA chargesheet reporting",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R011",
+      "source_id": "P033",
+      "relationship_type": "VICTIM_IN",
+      "target_id": "CASE004",
+      "verification": "source-backed",
+      "source_note": "Court judgment",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R012",
+      "source_id": "P034",
+      "relationship_type": "CONVICTED_IN",
+      "target_id": "CASE004",
+      "verification": "source-backed",
+      "source_note": "Trial judgment",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R013",
+      "source_id": "P034",
+      "relationship_type": "INVESTIGATED_IN",
+      "target_id": "CASE004",
+      "verification": "source-backed",
+      "source_note": "Court judgment",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R014",
+      "source_id": "P035",
+      "relationship_type": "SURVIVOR_IN",
+      "target_id": "CASE005",
+      "verification": "source-backed",
+      "source_note": "PTI/press reporting",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R015",
+      "source_id": "P037",
+      "relationship_type": "ACCUSED_IN",
+      "target_id": "CASE005",
+      "verification": "source-backed",
+      "source_note": "Arrest reporting",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R016",
+      "source_id": "P038",
+      "relationship_type": "ACCUSED_IN",
+      "target_id": "CASE005",
+      "verification": "source-backed",
+      "source_note": "Arrest reporting",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R017",
+      "source_id": "P039",
+      "relationship_type": "ACCUSED_IN",
+      "target_id": "CASE005",
+      "verification": "source-backed",
+      "source_note": "Arrest reporting",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R018",
+      "source_id": "P039",
+      "relationship_type": "ARRESTED_AT",
+      "target_id": "LOC009",
+      "verification": "source-backed",
+      "source_note": "PTI/ThePrint Apr 26 2025",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R019",
+      "source_id": "ORG001",
+      "relationship_type": "INVESTIGATES",
+      "target_id": "CASE001",
+      "verification": "source-backed",
+      "source_note": "SIT final-report reporting",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R020",
+      "source_id": "ORG003",
+      "relationship_type": "HEARS",
+      "target_id": "CASE001",
+      "verification": "source-backed",
+      "source_note": "Final report submitted to Belthangady court",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R021",
+      "source_id": "ORG005",
+      "relationship_type": "INVESTIGATES",
+      "target_id": "CASE002",
+      "verification": "source-backed",
+      "source_note": "SIT report",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R022",
+      "source_id": "ORG006",
+      "relationship_type": "INVESTIGATES",
+      "target_id": "CASE003",
+      "verification": "source-backed",
+      "source_note": "NIA chargesheet",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R023",
+      "source_id": "ORG007",
+      "relationship_type": "HEARS",
+      "target_id": "CASE003",
+      "verification": "source-backed",
+      "source_note": "Court cognisance",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R024",
+      "source_id": "ORG008",
+      "relationship_type": "INVESTIGATES",
+      "target_id": "CASE004",
+      "verification": "source-backed",
+      "source_note": "Court judgment",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R025",
+      "source_id": "ORG009",
+      "relationship_type": "HEARS",
+      "target_id": "CASE004",
+      "verification": "source-backed",
+      "source_note": "Trial judgment",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R026",
+      "source_id": "ORG010",
+      "relationship_type": "INVESTIGATES",
+      "target_id": "CASE005",
+      "verification": "source-backed",
+      "source_note": "Police reporting",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R027",
+      "source_id": "CASE001",
+      "relationship_type": "HAS_LOCATION",
+      "target_id": "LOC001",
+      "verification": "source-backed",
+      "source_note": "17 locations reported",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R028",
+      "source_id": "CASE001",
+      "relationship_type": "HEARD_AT",
+      "target_id": "LOC002",
+      "verification": "source-backed",
+      "source_note": "Final report submitted at Belthangady court",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R029",
+      "source_id": "CASE002",
+      "relationship_type": "OCCURRED_IN",
+      "target_id": "LOC003",
+      "verification": "source-backed",
+      "source_note": "Varanasi reporting",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R030",
+      "source_id": "CASE003",
+      "relationship_type": "ABDUCTION_AREA",
+      "target_id": "LOC004",
+      "verification": "source-backed",
+      "source_note": "NIA/court reporting",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R031",
+      "source_id": "CASE003",
+      "relationship_type": "RECOVERY_AREA",
+      "target_id": "LOC005",
+      "verification": "source-backed",
+      "source_note": "NIA/court reporting",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R032",
+      "source_id": "CASE004",
+      "relationship_type": "CRIME_SCENE",
+      "target_id": "LOC006",
+      "verification": "source-backed",
+      "source_note": "Court judgment",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R033",
+      "source_id": "CASE005",
+      "relationship_type": "CRIME_SCENE",
+      "target_id": "LOC008",
+      "verification": "source-backed",
+      "source_note": "PTI reporting",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R034",
+      "source_id": "EV001",
+      "relationship_type": "SUPPORTS",
+      "target_id": "E005",
+      "verification": "source-backed",
+      "source_note": "Final-report reporting",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R035",
+      "source_id": "EV002",
+      "relationship_type": "PART_OF",
+      "target_id": "E005",
+      "verification": "source-backed",
+      "source_note": "Final-report reporting",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R036",
+      "source_id": "EV003",
+      "relationship_type": "PART_OF",
+      "target_id": "E005",
+      "verification": "source-backed",
+      "source_note": "Final-report reporting",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R037",
+      "source_id": "EV004",
+      "relationship_type": "PART_OF",
+      "target_id": "E005",
+      "verification": "source-backed",
+      "source_note": "Final-report reporting",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R038",
+      "source_id": "EV005",
+      "relationship_type": "EXAMINED_IN",
+      "target_id": "E012",
+      "verification": "source-backed",
+      "source_note": "SIT report",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R039",
+      "source_id": "EV006",
+      "relationship_type": "EXAMINED_IN",
+      "target_id": "E012",
+      "verification": "source-backed",
+      "source_note": "SIT report",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R040",
+      "source_id": "EV007",
+      "relationship_type": "EXAMINED_IN",
+      "target_id": "E012",
+      "verification": "source-backed",
+      "source_note": "SIT report",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R041",
+      "source_id": "EV008",
+      "relationship_type": "EXAMINED_IN",
+      "target_id": "E012",
+      "verification": "source-backed",
+      "source_note": "SIT report",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R042",
+      "source_id": "EV012",
+      "relationship_type": "SUPPORTS",
+      "target_id": "E020",
+      "verification": "source-backed",
+      "source_note": "Court judgment",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R043",
+      "source_id": "EV013",
+      "relationship_type": "SUPPORTS",
+      "target_id": "E020",
+      "verification": "source-backed",
+      "source_note": "Court judgment",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R044",
+      "source_id": "EV014",
+      "relationship_type": "SUPPORTS",
+      "target_id": "E020",
+      "verification": "source-backed",
+      "source_note": "Court judgment",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R045",
+      "source_id": "EV015",
+      "relationship_type": "PART_OF",
+      "target_id": "E020",
+      "verification": "source-backed",
+      "source_note": "Court judgment",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R046",
+      "source_id": "EV016",
+      "relationship_type": "PART_OF",
+      "target_id": "E020",
+      "verification": "source-backed",
+      "source_note": "Court judgment",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R047",
+      "source_id": "EV017",
+      "relationship_type": "PART_OF",
+      "target_id": "E020",
+      "verification": "source-backed",
+      "source_note": "Court judgment",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R048",
+      "source_id": "EV018",
+      "relationship_type": "PART_OF",
+      "target_id": "E020",
+      "verification": "source-backed",
+      "source_note": "Court judgment",
+      "confidence": "high"
+    },
+    {
+      "relationship_id": "R049",
+      "source_id": "EV019",
+      "relationship_type": "EXAMINED_IN",
+      "target_id": "CASE005",
+      "verification": "source-backed",
+      "source_note": "Police investigation reporting",
+      "confidence": "medium"
+    },
+    {
+      "relationship_id": "R050",
+      "source_id": "EV020",
+      "relationship_type": "EXAMINED_IN",
+      "target_id": "CASE005",
+      "verification": "source-backed",
+      "source_note": "Chargesheet/reporting",
+      "confidence": "medium"
+    },
+    {
+      "relationship_id": "R051",
+      "source_id": "EV021",
+      "relationship_type": "EXAMINED_IN",
+      "target_id": "CASE005",
+      "verification": "source-backed",
+      "source_note": "Police investigation reporting",
+      "confidence": "medium"
+    },
+    {
+      "relationship_id": "R052",
+      "source_id": "EV022",
+      "relationship_type": "EXAMINED_IN",
+      "target_id": "CASE005",
+      "verification": "source-backed",
+      "source_note": "Police investigation reporting",
+      "confidence": "medium"
+    },
+    {
+      "relationship_id": "R053",
+      "source_id": "EV023",
+      "relationship_type": "EXAMINED_IN",
+      "target_id": "CASE005",
+      "verification": "source-backed",
+      "source_note": "Police investigation reporting",
+      "confidence": "medium"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "S001",
+      "title": "Dharmasthala final report",
+      "publisher": "New Indian Express",
+      "date": "2026-07-16",
+      "url": "https://www.newindianexpress.com/states/karnataka/2026/Jul/16/sit-submits-7005-page-final-report-in-dharmasthala-mass-burial-case",
+      "supports": "7,005-page final report; 255 witnesses; FSL; 4TB/video evidence; 17 sites"
+    },
+    {
+      "source_id": "S002",
+      "title": "Dharmasthala final report",
+      "publisher": "Times of India",
+      "date": "2026-07-15",
+      "url": "https://timesofindia.indiatimes.com/city/mangaluru/dharmasthala-mass-burial-probe-sit-files-7000-page-final-report-with-255-witness-testimonies-bone-samples-and-4tb-of-digital-records/articleshow/132417135.cms",
+      "supports": "12-volume report; witness and forensic/digital material"
+    },
+    {
+      "source_id": "S003",
+      "title": "Varanasi 14th arrest",
+      "publisher": "Times of India",
+      "date": "2025-04-16",
+      "url": "https://timesofindia.indiatimes.com/city/varanasi/varanasi-gang-rape-case-one-more-held-total-arrests-at-14/articleshow/120339858.cms",
+      "supports": "14 arrests reported"
+    },
+    {
+      "source_id": "S004",
+      "title": "Varanasi SIT report",
+      "publisher": "Hindustan Times",
+      "date": "2025-06-28",
+      "url": "https://www.hindustantimes.com/cities/lucknow-news/varanasi-gang-rape-case-can-t-be-denied-that-the-accused-committed-the-crime-says-sit-101751047814484-amp.html",
+      "supports": "SIT report; CDR, CCTV, statements"
+    },
+    {
+      "source_id": "S005",
+      "title": "Varanasi SIT report",
+      "publisher": "Times of India",
+      "date": "2025-06-26",
+      "url": "https://timesofindia.indiatimes.com/city/varanasi/varanasi-gang-rape-case-claims-of-survivor-cant-be-overruled-says-sit-report/articleshow/122095412.cms",
+      "supports": "SIT report and presence at places/times"
+    },
+    {
+      "source_id": "S006",
+      "title": "Jiribam NIA chargesheet",
+      "publisher": "Hindustan Times",
+      "date": "2026-01-29",
+      "url": "https://www.hindustantimes.com/india-news/nia-files-chargesheets-in-manipur-s-jiribam-killings-pnb-18-85-crore-robbery-cases-101769701605463.html",
+      "supports": "Three chargesheeted accused; six victims; Jan 23 filing"
+    },
+    {
+      "source_id": "S007",
+      "title": "Jiribam court cognisance",
+      "publisher": "Free Press Journal",
+      "date": "2026-01-30",
+      "url": "https://www.freepressjournal.in/india/nia-court-takes-cognisance-of-chargesheet-in-jiribam-meitei-family-killing-case-after-year-long-probe",
+      "supports": "Court cognisance and accused identities"
+    },
+    {
+      "source_id": "S008",
+      "title": "RG Kar trial judgment",
+      "publisher": "Sealdah court judgment PDF",
+      "date": "2025-01-20",
+      "url": "https://images.assettype.com/barandbench/2025-01-20/eob14cyw/RG_Kar_Case___Judgment.pdf",
+      "supports": "CCTV, DNA, CFSL, toxicology, devices, duty roster, CDR"
+    },
+    {
+      "source_id": "S009",
+      "title": "Bopdev third arrest",
+      "publisher": "ThePrint / PTI",
+      "date": "2025-04-26",
+      "url": "https://theprint.in/india/third-accused-in-bopdev-ghat-gangrape-case-nabbed/2605281/",
+      "supports": "Third arrest and first two accused"
+    }
+  ]
+}

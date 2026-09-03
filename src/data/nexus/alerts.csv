@@ -1,0 +1,6 @@
+alert_id,severity,type,primary_entity,observed,baseline,reason,detected_at,score,evidence_ids
+AL001,HIGH,COMMUNICATION_BURST,P001,12 rapid calls across 48 minutes during a high-activity window.,3–5 interactions/day synthetic baseline.,Activity substantially exceeds the synthetic baseline and spans multiple contacts.,2026-08-21T09:02:00,94,CDR-B061;CDR-B062;CDR-B063
+AL002,HIGH,CROSS_COMMUNITY_LINK,P001,Repeated contact and co-location with entities in C02.,No prior cross-community link in the synthetic baseline window.,A high-frequency relationship appears to bridge C01 and C02.,2026-08-21T10:30:00,89,FIR-19027;SRV-1002
+AL003,MEDIUM,CO_LOCATION,P003,P003 and P007 observed in the same location window.,No co-location on prior baseline dates.,Temporal proximity requires investigator review.,2026-08-20T19:15:00,82,SRV-1003
+AL004,HIGH,TRANSACTION_BURST,A002,"Multiple transfers across A002, A004 and A006.",Low-volume synthetic account activity.,Transaction frequency and amount temporarily increased.,2026-08-25T12:00:00,86,TXE0201;TXE0202
+AL005,MEDIUM,RECENT_ACTIVITY_SPIKE,P011,Activity increased materially in the final case days.,Lower contact volume during earlier dates.,Recent activity exceeds synthetic historical baseline.,2026-08-24T20:00:00,80,SRV-1005;CDR-00041
