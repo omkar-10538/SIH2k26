@@ -131,7 +131,7 @@ export function InvestigationProvider({ children }: { children: ReactNode }) {
   // the case store after addCase() writes a new custom case.
   const [casesVersion, setCasesVersion] = useState(0);
   const cases = useMemo(() => getCases(), [casesVersion]); // eslint-disable-line react-hooks/exhaustive-deps
-  const [selectedCaseId, setSelectedCaseId] = useState<string | null>('24-0817');
+  const [selectedCaseId, setSelectedCaseId] = useState<string | null>(null);
   const [topSection, setTopSectionState] = useState<TopSection>('dashboard');
 
   // casesVersion is in the deps deliberately: ingesting a document INTO the
