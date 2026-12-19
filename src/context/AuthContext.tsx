@@ -7,7 +7,13 @@ interface AuthContextValue {
   user: User | null;
   loading: boolean;
   signIn: (email: string, password: string) => Promise<{ error: string | null }>;
-  signUp: (email: string, password: string) => Promise<{ error: string | null; needsEmailConfirm: boolean }>;
+  signInWithGoogle: () => Promise<{ error: string | null }>;
+  signUp: (
+    email: string,
+    password: string,
+    gender: string,
+    phone?: string
+  ) => Promise<{ error: string | null; needsEmailConfirm: boolean }>;
   signOut: () => Promise<void>;
 }
 
@@ -46,8 +52,27 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     return { error: error ? error.message : null };
   };
 
-  const signUp: AuthContextValue['signUp'] = async (email, password) => {
-    const { data, error } = await supabase.auth.signUp({ email, password });
+  const signInWithGoogle: AuthContextValue['signInWithGoogle'] = async () => {
+    const { error } = await supabase.auth.signInWithOAuth({
+      provider: 'google',
+      options: {
+        redirectTo: window.location.origin,
+      },
+    });
+    return { error: error ? error.message : null };
+  };
+
+  const signUp: AuthContextValue['signUp'] = async (email, password, gender, phone) => {
+    const { data, error } = await supabase.auth.signUp({
+      email,
+      password,
+      options: {
+        data: {
+          gender,
+          phone: phone?.trim() || null,
+        },
+      },
+    });
     if (error) return { error: error.message, needsEmailConfirm: false };
     // If the Supabase project has "Confirm email" turned on, signUp succeeds
     // but returns no session until the officer clicks the emailed link.
@@ -60,7 +85,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
   };
 
   return (
-    <AuthContext.Provider value={{ session, user: session?.user ?? null, loading, signIn, signUp, signOut }}>
+    <AuthContext.Provider value={{ session, user: session?.user ?? null, loading, signIn, signInWithGoogle, signUp, signOut }}>
       {children}
     </AuthContext.Provider>
   );
